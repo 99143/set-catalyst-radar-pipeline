@@ -31,6 +31,90 @@ _DEFAULT_HEADERS: dict[str, str] = {
 }
 
 _SYMBOL_BRACKET_RE = re.compile(r"\b([A-Z0-9]{2,10}(?:-[A-Z0-9]{1,4})?)\b")
+_STRICT_TICKER_RE = re.compile(r"(?<![A-Za-z0-9])([A-Z][A-Z0-9]{1,9})(?![A-Za-z0-9])")
+
+# Default public Thai stock news RSS 2.0 feeds accessible without WAF/login
+DEFAULT_THAI_STOCK_RSS_URLS: tuple[str, ...] = (
+    "https://www.mitihoon.com/feed",
+    "https://hoonsmart.com/feed",
+    "https://www.kaohoon.com/feed",
+)
+
+# Max RSS XML payload size (2 MB) to guard against memory exhaustion
+_MAX_RSS_BYTES = 2 * 1024 * 1024
+
+# Common non-ticker uppercase acronyms/brokers/macro terms appearing in Thai stock headlines
+_NON_TICKER_TOKENS: frozenset[str] = frozenset(
+    {
+        # Market & financial acronyms
+        "SET", "MAI", "SET50", "SET100", "SSET", "SETHD", "TFEX", "NVDR", "IPO", "ETF",
+        "DR", "DRX", "DW", "REIT", "IFF", "PF", "ESG", "CG", "AGM", "EGM", "F45", "MDA",
+        "XD", "XM", "XR", "XW", "XI", "XT", "XA", "XE", "XN", "XB", "SP", "NP", "NC",
+        "CB", "CS", "CC", "CF", "T1", "T2", "T3", "H", "C", "RO", "PP", "PO", "ESOP",
+        "EPS", "PE", "PBV", "ROE", "ROA", "EBITDA", "EBIT", "GPM", "NPM", "NAV", "AUM",
+        "NPL", "NIM", "CASA", "CAR", "LTV", "YOY", "QOQ", "MOM", "YTD", "EOD", "VWAP",
+        "Q1", "Q2", "Q3", "Q4", "H1", "H2", "FY", "1H", "2H", "9M", "6M", "3M", "12M",
+        # Macro / currencies / commodities / tech buzzwords
+        "AI", "EV", "IT", "ICT", "IOT", "ESG", "GDP", "CPI", "PCE", "PMI", "NFP", "VIX",
+        "FED", "FOMC", "ECB", "BOJ", "BOE", "PBOC", "BOT", "SEC", "IMF", "OPEC", "WTO",
+        "USD", "THB", "EUR", "JPY", "CNY", "GBP", "HKD", "SGD", "AUD", "WTI", "LNG",
+        "BTC", "ETH", "MW", "GW", "KW", "PPA", "COD", "EPC", "OEM", "ODM", "B2B", "B2C",
+        "CEO", "CFO", "COO", "CTO", "CIO", "PR", "IR", "HR", "CSR", "API", "APP", "RSS",
+        "PDF", "URL", "HTTP", "HTTPS", "HTML", "XML", "JSON", "NEWS", "LIVE", "TOP",
+        "US", "USA", "UK", "EU", "CN", "JP", "TH", "SG", "HK", "CLMV", "ASEAN", "EEC",
+        "CHATGPT", "GEMINI", "GPT", "LLM", "CLOUD", "DATA", "TECH", "DIGITAL", "GREEN",
+        # Broker & media abbreviations frequently appearing in headlines/categories
+        "CGSI", "KGI", "FSS", "KSS", "ASPS", "YUANTA", "CNS", "DBS", "BLS", "DAOL",
+        "PI", "MST", "LHS", "TRINITY", "GLOBLEX", "UOBKH", "INVX", "SCBS", "KS", "TISCOSEC",
+        "KTX", "BEYOND", "NOMURA", "JPM", "MS", "GS", "UBS", "CITI", "HSBC", "BAML",
+        "CARDX", "DAP", "FINNET", "IAA", "SAA", "FETCO", "TFPA", "THAIBMA", "NDID",
+        "KAOHOON", "HOONSMART", "MITIHOON", "THUNHOON", "INFOQUEST", "SETTRADE",
+        "EFIN", "EFINANCETHAI", "BLOOMBERG", "REUTERS", "CNBC", "WSJ", "FT",
+        "BREAKING", "EXCLUSIVE", "HOT", "UPDATE", "TODAY", "SPECIAL", "REPORT",
+    }
+)
+
+
+def _extract_thai_stock_symbols(title: str, categories: list[str] | None = None) -> list[str]:
+    """Extract plausible SET/mai ticker symbols from a Thai news title and RSS categories."""
+    found: list[str] = []
+    seen: set[str] = set()
+
+    def _collect(text: str) -> None:
+        # Normalize Unicode dashes so patterns like "CFRESH–ASIAN–TFM" or "DELTA-GULF" split cleanly
+        normalized = re.sub(r"[–—/|,():\[\]\"'“”‘’]+", " ", text)
+        for token in _STRICT_TICKER_RE.findall(normalized):
+            if token in _NON_TICKER_TOKENS:
+                continue
+            # Reject pure-digit-heavy tokens like Q1, 2026, M1
+            if not any(ch.isalpha() for ch in token):
+                continue
+            sym = normalize_symbol(token)
+            if sym and sym not in _NON_TICKER_TOKENS and sym not in seen:
+                seen.add(sym)
+                found.append(sym)
+
+    # 1) Prioritize tickers explicitly appearing in the headline
+    _collect(title)
+    # 2) If none in headline, inspect clean single-token RSS category tags (e.g. "TTB", "AOT")
+    if not found and categories:
+        for cat in categories:
+            cat_clean = cat.strip()
+            if re.fullmatch(r"[A-Z][A-Z0-9]{1,9}", cat_clean) and cat_clean not in _NON_TICKER_TOKENS:
+                sym = normalize_symbol(cat_clean)
+                if sym and sym not in seen:
+                    seen.add(sym)
+                    found.append(sym)
+    return found
+
+
+def _safe_parse_xml(xml_text: str) -> ET.Element:
+    """Parse RSS XML while rejecting DOCTYPE/ENTITY declarations (XXE/entity expansion defense)."""
+    if len(xml_text.encode("utf-8", errors="ignore")) > _MAX_RSS_BYTES:
+        raise ValueError("RSS payload exceeds maximum allowed size.")
+    if re.search(r"<!\s*(DOCTYPE|ENTITY)\b", xml_text, re.IGNORECASE):
+        raise ValueError("Unsafe XML declaration (DOCTYPE/ENTITY) rejected.")
+    return ET.fromstring(xml_text)
 
 
 def session_window_ict(session: str, target_date: date) -> tuple[datetime, datetime]:
@@ -189,12 +273,16 @@ class SetNewsAdapter(NewsSourceAdapter):
         payload: Any,
         start_dt: datetime,
         end_dt: datetime,
+        lookback_hours: int = 48,
     ) -> list[NewsItem]:
         records = payload.get("newsInfoList", []) if isinstance(payload, dict) else []
         if not isinstance(records, list):
             return []
 
-        items: list[NewsItem] = []
+        fallback_start = end_dt - timedelta(hours=max(24, lookback_hours))
+        in_window: list[NewsItem] = []
+        in_lookback: list[NewsItem] = []
+
         for row in records:
             if not isinstance(row, dict):
                 continue
@@ -205,8 +293,6 @@ class SetNewsAdapter(NewsSourceAdapter):
 
             raw_dt = str(row.get("datetime") or row.get("publishedAt") or "").strip()
             parsed_dt = _parse_iso_or_rfc_datetime(raw_dt)
-            if parsed_dt is not None and not (start_dt <= parsed_dt <= end_dt):
-                continue
 
             raw_url = row.get("url") or row.get("newsUrl")
             full_url = urljoin(self.SET_BASE_URL, str(raw_url)) if raw_url else None
@@ -216,18 +302,22 @@ class SetNewsAdapter(NewsSourceAdapter):
             category = str(row.get("source") or row.get("newsType") or "SET Announcement").strip()
             summary = str(row.get("summary") or headline).strip()
 
-            items.append(
-                NewsItem(
-                    symbol=sym,
-                    headline=headline,
-                    category=category,
-                    published_at=parsed_dt.isoformat() if parsed_dt else raw_dt or end_dt.isoformat(),
-                    summary_text=summary,
-                    source_url=sanitize_http_url(full_url),
-                    pdf_url=sanitize_http_url(full_pdf),
-                )
+            item = NewsItem(
+                symbol=sym,
+                headline=headline,
+                category=category,
+                published_at=parsed_dt.isoformat() if parsed_dt else raw_dt or end_dt.isoformat(),
+                summary_text=summary,
+                source_url=sanitize_http_url(full_url),
+                pdf_url=sanitize_http_url(full_pdf),
             )
-        return items
+
+            if parsed_dt is None or (start_dt <= parsed_dt <= end_dt):
+                in_window.append(item)
+            elif fallback_start <= parsed_dt <= end_dt:
+                in_lookback.append(item)
+
+        return in_window if in_window else in_lookback
 
     def _parse_set_html(self, html_text: str, target_date: date) -> list[NewsItem]:
         """Best-effort HTML parser for SET news detail links if JSON API is unavailable."""
@@ -286,6 +376,130 @@ class SetNewsAdapter(NewsSourceAdapter):
         return items
 
 
+class ThaiStockRssNewsAdapter(NewsSourceAdapter):
+    """Fetches public Thai stock news from accessible RSS 2.0 feeds (Mitihoon, HoonSmart, Kaohoon).
+
+    Serves as a reliable primary/fallback source when SET's direct JSON endpoint is gated
+    behind WAF (HTTP 403) on cloud CI runners such as GitHub Actions.
+    """
+
+    def __init__(
+        self,
+        rss_urls: list[str] | tuple[str, ...] | None = None,
+        lookback_hours: int = 48,
+        timeout_seconds: float = 15.0,
+        session_http: requests.Session | None = None,
+        fallback_adapter: NewsSourceAdapter | None = None,
+    ) -> None:
+        raw_urls = list(rss_urls) if rss_urls is not None else list(DEFAULT_THAI_STOCK_RSS_URLS)
+        self.rss_urls = [u for u in raw_urls if sanitize_http_url(u)]
+        self.lookback_hours = max(12, int(lookback_hours))
+        self.timeout_seconds = timeout_seconds
+        self.http = session_http or requests.Session()
+        self.fallback_adapter = fallback_adapter
+
+    def fetch_news(self, session: str, target_date: date) -> list[NewsItem]:
+        _, end_dt = session_window_ict(session, target_date)
+        now_ict = datetime.now(ICT_TZ)
+        # Allow news up to current time on target_date (handles manual workflow_dispatch after 09:00)
+        window_end = max(end_dt, now_ict) if target_date == now_ict.date() else end_dt
+        window_start = window_end - timedelta(hours=self.lookback_hours)
+
+        results: list[NewsItem] = []
+        for url in self.rss_urls:
+            try:
+                resp = self.http.get(
+                    url,
+                    headers={
+                        **_DEFAULT_HEADERS,
+                        "Accept": "application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8",
+                    },
+                    timeout=self.timeout_seconds,
+                )
+                if resp.status_code != 200 or not resp.text:
+                    logger.warning("Thai Stock RSS %s returned status=%s", url, resp.status_code)
+                    continue
+                parsed = self.parse_rss_xml(
+                    resp.text,
+                    source_label=self._label_from_url(url),
+                    window_start=window_start,
+                    window_end=window_end,
+                )
+                logger.info("Thai Stock RSS %s yielded %d stock-tagged items.", url, len(parsed))
+                results.extend(parsed)
+            except (requests.RequestException, ET.ParseError, ValueError) as exc:
+                logger.warning("Thai Stock RSS %s failed: %s", url, exc)
+
+        if not results and self.fallback_adapter is not None:
+            logger.warning(
+                "Falling back to %s because Thai Stock RSS feeds returned 0 items.",
+                type(self.fallback_adapter).__name__,
+            )
+            return self.fallback_adapter.fetch_news(session=session, target_date=target_date)
+        return results
+
+    @staticmethod
+    def _label_from_url(url: str) -> str:
+        from urllib.parse import urlparse
+
+        host = (urlparse(url).netloc or "RSS").lower()
+        if host.startswith("www."):
+            host = host[4:]
+        return f"Thai Stock RSS ({host})"
+
+    @staticmethod
+    def parse_rss_xml(
+        xml_text: str,
+        source_label: str = "Thai Stock RSS",
+        window_start: datetime | None = None,
+        window_end: datetime | None = None,
+    ) -> list[NewsItem]:
+        """Parse RSS 2.0 XML safely into normalized NewsItem objects within the lookback window."""
+        root = _safe_parse_xml(xml_text)
+        items: list[NewsItem] = []
+        for node in root.findall(".//item"):
+            title = " ".join((node.findtext("title") or "").split())
+            if not title:
+                continue
+
+            pub_raw = (node.findtext("pubDate") or "").strip()
+            parsed_dt = _parse_iso_or_rfc_datetime(pub_raw)
+            if parsed_dt is not None:
+                if window_start is not None and parsed_dt < window_start:
+                    continue
+                if window_end is not None and parsed_dt > window_end + timedelta(hours=2):
+                    continue
+
+            categories = [
+                (cat.text or "").strip()
+                for cat in node.findall("category")
+                if cat.text and cat.text.strip()
+            ]
+            symbols = _extract_thai_stock_symbols(title, categories)
+            if not symbols:
+                continue
+
+            desc_raw = (node.findtext("description") or title).strip()
+            desc_clean = " ".join(re.sub(r"<[^>]+>", " ", desc_raw).split())[:800]
+            link = sanitize_http_url((node.findtext("link") or "").strip())
+            published_str = parsed_dt.isoformat() if parsed_dt else pub_raw
+
+            # Emit at most 2 symbols per multi-stock headline to keep candidate list focused
+            for sym in symbols[:2]:
+                items.append(
+                    NewsItem(
+                        symbol=sym,
+                        headline=title,
+                        category=source_label,
+                        published_at=published_str,
+                        summary_text=desc_clean or title,
+                        source_url=link,
+                        pdf_url=None,
+                    )
+                )
+        return items
+
+
 class SettradeRssAdapter(NewsSourceAdapter):
     """Optional supplementary adapter for Settrade RSS XML feeds (IAA Consensus / broker research).
 
@@ -313,14 +527,14 @@ class SettradeRssAdapter(NewsSourceAdapter):
                     logger.warning("Settrade RSS %s returned status=%s", url, resp.status_code)
                     continue
                 results.extend(self.parse_rss_xml(resp.text))
-            except (requests.RequestException, ET.ParseError) as exc:
+            except (requests.RequestException, ET.ParseError, ValueError) as exc:
                 logger.warning("Settrade RSS %s failed: %s", url, exc)
         return results
 
     @staticmethod
     def parse_rss_xml(xml_text: str) -> list[NewsItem]:
         """Parse RSS 2.0 XML into normalized NewsItem objects."""
-        root = ET.fromstring(xml_text)
+        root = _safe_parse_xml(xml_text)
         items: list[NewsItem] = []
         for node in root.findall(".//item"):
             title = (node.findtext("title") or "").strip()
@@ -328,8 +542,8 @@ class SettradeRssAdapter(NewsSourceAdapter):
             link = (node.findtext("link") or "").strip()
             pub_raw = (node.findtext("pubDate") or "").strip()
 
-            match = _SYMBOL_BRACKET_RE.search(title)
-            sym = normalize_symbol(match.group(1)) if match else ""
+            symbols = _extract_thai_stock_symbols(title)
+            sym = symbols[0] if symbols else ""
             if not sym or not title:
                 continue
 
