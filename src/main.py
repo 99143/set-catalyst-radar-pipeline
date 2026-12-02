@@ -18,6 +18,7 @@ from src.adapters.news_source import (
     NewsSourceAdapter,
     SetNewsAdapter,
     SettradeRssAdapter,
+    ThaiStockRssNewsAdapter,
 )
 from src.models import ALLOWED_SESSIONS, validate_brief_payload
 from src.prefilter import prefilter_and_dedupe
@@ -83,8 +84,16 @@ def run_pipeline(
         if dry_run:
             news_adapter = FixtureNewsAdapter()
         else:
-            fallback = FixtureNewsAdapter() if fallback_to_fixture else None
-            news_adapter = SetNewsAdapter(fallback_adapter=fallback)
+            fixture_fallback = FixtureNewsAdapter() if fallback_to_fixture else None
+            rss_env = os.environ.get("THAI_NEWS_RSS_URLS", "").strip()
+            custom_rss_urls = [u.strip() for u in rss_env.split(",") if u.strip()] if rss_env else None
+            lookback_hours = int(os.environ.get("NEWS_LOOKBACK_HOURS", "48"))
+            rss_fallback = ThaiStockRssNewsAdapter(
+                rss_urls=custom_rss_urls,
+                lookback_hours=lookback_hours,
+                fallback_adapter=fixture_fallback,
+            )
+            news_adapter = SetNewsAdapter(fallback_adapter=rss_fallback)
 
     if price_adapter is None:
         if dry_run:
