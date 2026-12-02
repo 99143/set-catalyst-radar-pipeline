@@ -64,8 +64,9 @@ _NON_TICKER_TOKENS: frozenset[str] = frozenset(
         "US", "USA", "UK", "EU", "CN", "JP", "TH", "SG", "HK", "CLMV", "ASEAN", "EEC",
         "CHATGPT", "GEMINI", "GPT", "LLM", "CLOUD", "DATA", "TECH", "DIGITAL", "GREEN",
         # Broker & media abbreviations frequently appearing in headlines/categories
-        "CGSI", "KGI", "FSS", "KSS", "ASPS", "YUANTA", "CNS", "DBS", "BLS", "DAOL",
+        "CGSI", "CGS", "CIMB", "KGI", "FSS", "KSS", "ASPS", "YUANTA", "CNS", "DBS", "BLS", "DAOL",
         "PI", "MST", "LHS", "TRINITY", "GLOBLEX", "UOBKH", "INVX", "SCBS", "KS", "TISCOSEC",
+        "KKPS", "KTBST", "TNS", "MAYBANK", "PHATRA", "FINANSIA", "ASIAPLUS",
         "KTX", "BEYOND", "NOMURA", "JPM", "MS", "GS", "UBS", "CITI", "HSBC", "BAML",
         "CARDX", "DAP", "FINNET", "IAA", "SAA", "FETCO", "TFPA", "THAIBMA", "NDID",
         "KAOHOON", "HOONSMART", "MITIHOON", "THUNHOON", "INFOQUEST", "SETTRADE",
