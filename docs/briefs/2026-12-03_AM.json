@@ -1,0 +1,215 @@
+{
+  "brief_id": "2026-12-03_AM",
+  "brief_date": "2026-12-03",
+  "session": "AM",
+  "generated_at": "2026-12-03T06:35:18+07:00",
+  "model_used": "gemini-3.8-flash",
+  "market_note": "ตลาดเช้านี้จับตารายการบิ๊กล็อตของ TTB หลัง ING เทขายเข้าโครงการซื้อหุ้นคืนครบโควตาก่อนกำหนด ขณะที่กลุ่มนิคม WHA มีแรงหนุนลุ้นผลงาน Q4 เติบโตจากการโอนสินทรัพย์เข้า REITs ด้านประเด็นความเสี่ยงต้องระวัง EMPIRE ที่เผชิญคดีฟ้องร้องมูลค่าสูงและแรงขายกดดันจาก Program Trading ใน TCAP",
+  "items": [
+    {
+      "rank": 1,
+      "symbol": "TTB",
+      "score": 4,
+      "tags": [
+        "ซื้อหุ้นคืน"
+      ],
+      "headline": "ING ขายบิ๊กล็อต TTB 1.4 หมื่นล้าน หนุนโครงการซื้อหุ้นคืนรอบ 5 ครบวงเงิน 35,000 ลบ. เร็วกว่าแผน 2 ปี",
+      "catalyst_bullets": [
+        "ING Bank ขายบิ๊กล็อต 5,404.71 ล้านหุ้น (5.52%) ที่ราคาเฉลี่ย 2.60 บาท รวม 14,053 ล้านบาท",
+        "หุ้นถูกซื้อเข้าโครงการซื้อหุ้นคืนรอบที่ 5 ส่งผลให้โครงการครบเต็มวงเงิน 35,000 ล้านบาท เร็วกว่าแผนเดิม 2 ปี",
+        "ลด overhang หุ้นจากผู้ถือหุ้นต่างชาติรายใหญ่"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": 14053.0
+      },
+      "market_snapshot": {
+        "close_price": 2.66,
+        "pct_change_1d": -0.75,
+        "pct_change_5d": 2.31,
+        "vol_ratio_5d": 0.89
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันขยับขึ้นเพียง 2.31% ยังไม่สะท้อนประเด็นบวกอย่างร้อนแรง",
+      "red_flags": [],
+      "source_url": "https://hoonsmart.com/archives/451882",
+      "pdf_url": null
+    },
+    {
+      "rank": 2,
+      "symbol": "WHA",
+      "score": 4,
+      "tags": [
+        "งบโตเซอร์ไพรส์"
+      ],
+      "headline": "WHA คงเป้าปี 69 ส่งสัญญาณ Q4 โตเด่นรับไฮซีซั่นโอนสินทรัพย์เข้า REITs",
+      "catalyst_bullets": [
+        "คงเป้าหมายผลการดำเนินงานปี 2569 พร้อมส่งสัญญาณ Q4/69 โตแรงต่อเนื่องทุกกลุ่มธุรกิจ",
+        "เตรียมบันทึกรายได้ขายสินทรัพย์เข้ากองทรัสต์ REITs ในไตรมาส 4",
+        "ไตรมาส 3/2569 โชว์กำไรปกติ 734 ล้านบาท เติบโต 15% YoY"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": 734.0,
+        "net_profit_yoy_pct": 15.0,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 4.34,
+        "pct_change_1d": -2.25,
+        "pct_change_5d": 0.93,
+        "vol_ratio_5d": 0.37
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันทรงตัวบวกเพียง 0.93% และราคา 1 วันปรับลง 2.25%",
+      "red_flags": [
+        "ขายสินทรัพย์"
+      ],
+      "source_url": "https://hoonsmart.com/archives/451873",
+      "pdf_url": null
+    },
+    {
+      "rank": 3,
+      "symbol": "NCL",
+      "score": 3,
+      "tags": [
+        "ได้งานใหญ่"
+      ],
+      "headline": "NCL เซ็นสัญญากรมสรรพาวุธทหารบก ขายหุ่นยนต์กู้ระเบิด 26.95 ล้านบาท",
+      "catalyst_bullets": [
+        "บริษัทย่อยลงนามขายหุ่นยนต์เก็บกู้วัตถุระเบิดขนาดกลางให้กองทัพบก",
+        "มูลค่าสัญญา 26.95 ล้านบาท ระยะเวลาดำเนินงาน 300 วัน",
+        "ช่วยเพิ่มแบ็กล็อกงานภาครัฐ"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": 26.95
+      },
+      "market_snapshot": {
+        "close_price": 0.05,
+        "pct_change_1d": 0.0,
+        "pct_change_5d": 0.0,
+        "vol_ratio_5d": 0.41
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันไม่เปลี่ยนแปลง (0.0%)",
+      "red_flags": [],
+      "source_url": "https://www.kaohoon.com/news/886560",
+      "pdf_url": null
+    },
+    {
+      "rank": 4,
+      "symbol": "SO",
+      "score": 3,
+      "tags": [
+        "ได้งานใหญ่"
+      ],
+      "headline": "SO ลุย Q4 ยกระดับ Outsourcing ปักธงเป้ารายได้ปี 70 แตะ 3,215 ล้านบาท โต 11%",
+      "catalyst_bullets": [
+        "ขับเคลื่อนไตรมาส 4/69 สู่โมเดล Next Standard of Outsourcing นำ AI-Data-Automation เชื่อม 4 กลุ่มธุรกิจ",
+        "ตั้งเป้าหมายรายได้ปี 2570 เติบโต 11% แตะระดับ 3,215 ล้านบาท"
+      ],
+      "key_numbers": {
+        "revenue_mb": 3215.0,
+        "revenue_yoy_pct": 11.0,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 4.6,
+        "pct_change_1d": 1.32,
+        "pct_change_5d": 1.77,
+        "vol_ratio_5d": 0.68
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันบวกเพียง 1.77% วอลุ่มเทรดยังไม่หนาแน่น",
+      "red_flags": [],
+      "source_url": "https://hoonsmart.com/archives/451866",
+      "pdf_url": null
+    },
+    {
+      "rank": 5,
+      "symbol": "TCAP",
+      "score": 2,
+      "tags": [
+        "Sell-on-Fact"
+      ],
+      "headline": "TCAP ร่วง 5% รับแรงกระแทก Program Trading สัดส่วนสูงเกือบ 60%",
+      "catalyst_bullets": [
+        "ถูกเทขายผ่าน Program Trading รวมมูลค่า 341.20 ล้านบาท",
+        "วอลุ่มหุ่นยนต์เทรดคิดเป็นสัดส่วนสูงถึง 59.67% ของมูลค่าซื้อขายรวมของหุ้น",
+        "ฉุดราคาปิดร่วงลง 5.03% วอลุ่มหนาแน่นกว่าค่าเฉลี่ย 5 วัน 3.03 เท่า"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": 341.2
+      },
+      "market_snapshot": {
+        "close_price": 75.5,
+        "pct_change_1d": -5.03,
+        "pct_change_5d": -0.66,
+        "vol_ratio_5d": 3.03
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันติดลบ 0.66% แต่เผชิญแรงขายฉับพลันในวันล่าสุด",
+      "red_flags": [],
+      "source_url": "https://www.kaohoon.com/news/886565",
+      "pdf_url": null
+    },
+    {
+      "rank": 6,
+      "symbol": "EMPIRE",
+      "score": 1,
+      "tags": [
+        "งบต่ำคาด/ขาดทุน"
+      ],
+      "headline": "EMPIRE เผชิญวิกฤตคดีความ โดน เพาเวอร์ไลน์ ยื่นฟ้องเรียกค่าเสียหาย 387.19 ล้านบาท",
+      "catalyst_bullets": [
+        "POWERLINE ยื่นฟ้องเรียกค่าเสียหาย 387.19 ล้านบาท ปมผิดสัญญาจ้างระบบปรับอากาศ",
+        "ศาลนัดชี้สองสถานวันที่ 25 มกราคม 2570 บริษัทเตรียมแต่งตั้งทนายสู้คดี",
+        "ราคาหุ้นทรุดหนัก 1 วัน -31.58% และ 5 วันร่วง -35.00%"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": 387.19
+      },
+      "market_snapshot": {
+        "close_price": 0.13,
+        "pct_change_1d": -31.58,
+        "pct_change_5d": -35.0,
+        "vol_ratio_5d": 5.57
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันดิ่งลงแรง -35.00% ไม่มีความเสี่ยง Sell-on-Fact แต่มีความเสี่ยงด้านพื้นฐานรุนแรง",
+      "red_flags": [],
+      "source_url": "https://www.kaohoon.com/news/886563",
+      "pdf_url": null
+    }
+  ]
+}
