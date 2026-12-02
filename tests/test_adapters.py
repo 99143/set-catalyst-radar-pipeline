@@ -13,6 +13,7 @@ from src.adapters.news_source import (
     FixtureNewsAdapter,
     SetNewsAdapter,
     SettradeRssAdapter,
+    ThaiStockRssNewsAdapter,
     session_window_ict,
 )
 
@@ -138,3 +139,103 @@ def test_yfinance_adapter_throttling_and_429_retry() -> None:
     # Must include 429 backoff (4.0s) and inter-ticker throttle (0.5s)
     assert 4.0 in sleeps
     assert 0.5 in sleeps
+
+
+def test_thai_stock_rss_parser_extracts_tickers_and_filters_noise_and_window() -> None:
+    from datetime import datetime, timedelta, timezone
+
+    ict = timezone(timedelta(hours=7))
+    win_end = datetime(2026, 12, 2, 9, 0, tzinfo=ict)
+    win_start = win_end - timedelta(hours=48)
+
+    xml_sample = """<?xml version="1.0" encoding="UTF-8"?>
+    <rss version="2.0"><channel><title>Thai Stock News</title>
+      <item>
+        <title>GUNKUL ผนึกสยามพิวรรธน์ Direct PPA 300 MW ต่อยอดโมเดล Solar-plus-Battery</title>
+        <description>&lt;p&gt;คว้างานใหญ่ 300 MW&lt;/p&gt;</description>
+        <link>https://www.mitihoon.com/2026/12/02/701624/</link>
+        <pubDate>Wed, 02 Dec 2026 02:38:09 +0000</pubDate>
+        <category>AI</category>
+      </item>
+      <item>
+        <title>CFRESH–ASIAN–TFM สะเทือน! วิกฤตกุ้งไทยลาม หวั่นฉุดกำไรปี 70</title>
+        <description>ผลกระทบกลุ่มส่งออก</description>
+        <link>https://www.mitihoon.com/2026/12/02/701594/</link>
+        <pubDate>Wed, 02 Dec 2026 02:04:17 +0000</pubDate>
+      </item>
+      <item>
+        <title>‘ทีทีบี’ ซื้อหุ้นคืนครบ 3.5 หมื่นล้านบาท เร็วกว่าแผน 2 ปี</title>
+        <description>โครงการซื้อหุ้นคืน</description>
+        <link>https://hoonsmart.com/archives/451604</link>
+        <pubDate>Tue, 01 Dec 2026 10:43:00 +0000</pubDate>
+        <category>Breaking News</category>
+        <category>TTB</category>
+      </item>
+      <item>
+        <title>CGSI มอง SET ไซด์เวย์ รับหุ้น AI ฟื้น</title>
+        <description>ภาพรวมตลาด</description>
+        <link>https://www.kaohoon.com/news/886252</link>
+        <pubDate>Wed, 02 Dec 2026 02:32:49 +0000</pubDate>
+      </item>
+      <item>
+        <title>PTT ข่าวเก่าเกิน 48 ชั่วโมง</title>
+        <description>ข่าวเก่า</description>
+        <link>https://www.kaohoon.com/news/old</link>
+        <pubDate>Sat, 28 Nov 2026 08:00:00 +0700</pubDate>
+      </item>
+    </channel></rss>
+    """
+    items = ThaiStockRssNewsAdapter.parse_rss_xml(
+        xml_sample,
+        source_label="Thai Stock RSS (test)",
+        window_start=win_start,
+        window_end=win_end,
+    )
+    symbols = [it.symbol for it in items]
+    # GUNKUL (1), CFRESH + ASIAN (capped at 2 per headline), TTB (via category tag)
+    # CGSI/SET/AI macro item must be skipped; old PTT item (>48h) must be skipped
+    assert symbols == ["GUNKUL", "CFRESH", "ASIAN", "TTB"]
+    assert items[0].summary_text == "คว้างานใหญ่ 300 MW"
+
+
+def test_thai_stock_rss_rejects_xxe_doctype() -> None:
+    malicious_xml = """<?xml version="1.0"?>
+    <!DOCTYPE foo [ <!ENTITY xxe SYSTEM "file:///etc/passwd"> ]>
+    <rss><channel><item><title>PTT &xxe;</title></item></channel></rss>
+    """
+    with pytest.raises(ValueError, match="Unsafe XML declaration"):
+        ThaiStockRssNewsAdapter.parse_rss_xml(malicious_xml)
+
+
+def test_set_news_adapter_falls_back_to_thai_stock_rss_on_403() -> None:
+    mock_http = MagicMock(spec=requests.Session)
+
+    blocked = MagicMock()
+    blocked.status_code = 403
+    blocked.headers = {"Content-Type": "text/html"}
+    blocked.text = "Incapsula block"
+
+    rss_ok = MagicMock()
+    rss_ok.status_code = 200
+    rss_ok.headers = {"Content-Type": "application/rss+xml; charset=UTF-8"}
+    rss_ok.text = """<?xml version="1.0" encoding="UTF-8"?>
+    <rss version="2.0"><channel><title>Mitihoon</title>
+      <item>
+        <title>AMATA ยอดขายที่ดีดตัวพุ่ง กูรูคาดโตยาวถึงปี 70</title>
+        <description>ยอดขายที่ดินนิคมฯ พุ่ง</description>
+        <link>https://www.mitihoon.com/2026/12/02/701587/</link>
+        <pubDate>Wed, 02 Dec 2026 01:57:43 +0000</pubDate>
+      </item>
+    </channel></rss>
+    """
+
+    mock_http.get.side_effect = [blocked, blocked, rss_ok]
+    rss_adapter = ThaiStockRssNewsAdapter(
+        rss_urls=["https://www.mitihoon.com/feed"],
+        session_http=mock_http,
+    )
+    set_adapter = SetNewsAdapter(session_http=mock_http, fallback_adapter=rss_adapter)
+    items = set_adapter.fetch_news(session="AM", target_date=date(2026, 12, 2))
+    assert len(items) == 1
+    assert items[0].symbol == "AMATA"
+    assert items[0].source_url == "https://www.mitihoon.com/2026/12/02/701587/"
