@@ -9,12 +9,12 @@ from pathlib import Path
 from src.models import (
     MarketSnapshot,
     NewsItem,
-    PROMPT_1_RESPONSE_SCHEMA,
     sanitize_http_url,
     validate_brief_payload,
 )
 from src.scorer.gemini_scorer import (
     GeminiScorer,
+    PROMPT_1_GEMINI_API_SCHEMA,
     build_prompt_1_user_message,
     escape_xml_delimiters,
 )
@@ -114,7 +114,7 @@ def test_gemini_scorer_enforces_schema_and_sell_on_fact_guardrail() -> None:
     validate_brief_payload(brief)
     assert captured["model"] == "gemini-4-hydrogen"
     assert captured["temperature"] == 0.1
-    assert captured["schema"] == PROMPT_1_RESPONSE_SCHEMA
+    assert captured["schema"] == PROMPT_1_GEMINI_API_SCHEMA
     assert "<source_data>" in str(captured["user_prompt"])
 
     item = brief["items"][0]
@@ -262,7 +262,36 @@ def test_m02_call_gemini_api_uses_response_json_schema_timeout_and_retry(monkeyp
     assert isinstance(cfg, dict)
     assert "response_json_schema" in cfg
     assert "response_schema" not in cfg
-    assert cfg["response_json_schema"] == PROMPT_1_RESPONSE_SCHEMA
+    assert cfg["response_json_schema"] == PROMPT_1_GEMINI_API_SCHEMA
+
+
+def test_gemini_api_schema_is_lean_without_state_explosion_constraints() -> None:
+    """Ensure PROMPT_1_GEMINI_API_SCHEMA omits constraints that trigger Gemini 400 state explosion."""
+    forbidden_keys = {
+        "minimum",
+        "maximum",
+        "minItems",
+        "maxItems",
+        "minLength",
+        "maxLength",
+        "additionalProperties",
+        "format",
+        "pattern",
+        "enum",
+        "description",
+    }
+
+    def _walk(node: object) -> None:
+        if isinstance(node, dict):
+            bad = forbidden_keys.intersection(node.keys())
+            assert not bad, f"Forbidden Gemini constraint keys found: {bad}"
+            for val in node.values():
+                _walk(val)
+        elif isinstance(node, list):
+            for elem in node:
+                _walk(elem)
+
+    _walk(PROMPT_1_GEMINI_API_SCHEMA)
 
 
 def test_m03_github_workflow_hardening() -> None:
