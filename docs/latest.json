@@ -2,94 +2,93 @@
   "brief_id": "2026-12-02_AM",
   "brief_date": "2026-12-02",
   "session": "AM",
-  "generated_at": "2026-12-02T10:06:58+07:00",
+  "generated_at": "2026-12-02T19:41:37+07:00",
   "model_used": "gemini-3.8-flash",
-  "market_note": "ภาพรวมตลาดรอบเช้ามีประเด็นข่าวจำกัด โดยมี TTB โดดเด่นสุดจากการปิดโครงการซื้อหุ้นคืนครบ 3.5 หมื่นล้านบาท หนุน EPS และ DPS ในระยะยาว ขณะที่ XPG เผยผลประกอบการ 9 เดือนกำไรเติบโตเด่น ส่วน KGEN และ TRUE มีความร่วมมือทางธุรกิจแต่ยังขาดรายละเอียดมูลค่าดีลที่ชัดเจน",
+  "market_note": "ภาพรวมตลาดเผชิญแรงขายจากแรงกดดันปัจจัยภายนอกและการขายผ่าน Program Trading ในหุ้นใหญ่ โดยมีประเด็นเฉพาะตัวทั้งการคว้างานภาครัฐ การแปลงหนี้เป็นทุน และคดีความฟ้องร้อง",
   "items": [
     {
       "rank": 1,
-      "symbol": "TTB",
+      "symbol": "WHA",
       "score": 4,
       "tags": [
-        "ซื้อหุ้นคืน"
+        "งบโตเซอร์ไพรส์"
       ],
-      "headline": "TTB ปิดโครงการซื้อหุ้นคืนครบ 35,000 ล้านบาท เร็วกว่าแผน 2 ปี",
+      "headline": "WHA ส่งสัญญาณ Q4/69 เติบโตต่อเนื่องทุกธุรกิจ ขายสินทรัพย์เข้ากอง REITs",
       "catalyst_bullets": [
-        "ซื้อหุ้นคืนครบวงเงิน 35,000 ล้านบาท จำนวน 15,423 ล้านหุ้น (ราว 16% ของหุ้นทั้งหมด) ที่ราคาเฉลี่ย 2.27 บาท",
-        "หนุนสัดส่วนกำไรต่อหุ้น (EPS) และผลตอบแทนเงินปันผล (DPS) สูงขึ้น ขณะที่ CAR ยังคงแข็งแกร่งเหนือ 19%"
+        "กำไรปกติ Q3/2569 อยู่ที่ 734 ล้านบาท เติบโต 15% YoY",
+        "ส่งสัญญาณ Q4/2569 เติบโตแข็งแกร่งจากการขายสินทรัพย์เข้ากอง REITs ต่อเนื่อง"
       ],
       "key_numbers": {
         "revenue_mb": null,
         "revenue_yoy_pct": null,
         "revenue_qoq_pct": null,
-        "net_profit_mb": null,
-        "net_profit_yoy_pct": null,
+        "net_profit_mb": 734.0,
+        "net_profit_yoy_pct": 15.0,
         "net_profit_qoq_pct": null,
-        "deal_value_mb": 35000.0
+        "deal_value_mb": null
       },
       "market_snapshot": {
-        "close_price": 2.68,
-        "pct_change_1d": -1.47,
-        "pct_change_5d": 0.75,
-        "vol_ratio_5d": 0.49
+        "close_price": 4.34,
+        "pct_change_1d": -2.25,
+        "pct_change_5d": 0.93,
+        "vol_ratio_5d": 0.37
       },
       "sell_on_fact_risk": "LOW",
-      "sell_on_fact_reason": "ราคา 5 วันขยับขึ้นเพียง 0.75% ไม่มีการเก็งกำไรล่วงหน้ารุนแรง",
+      "sell_on_fact_reason": "ราคา 5 วันขยับขึ้นเพียง 0.93% ยังไม่สะท้อนข่าวเชิงบวกมากเกินไป",
       "red_flags": [
-        "การซื้อหุ้นคืนสิ้นสุดลงแล้ว ทำให้แรงซื้อหนุนราคาจากกองทุนซื้อหุ้นคืนของธนาคารหมดลง"
+        "ขายสินทรัพย์"
       ],
-      "source_url": "https://hoonsmart.com/archives/451604",
+      "source_url": "https://hoonsmart.com/archives/451873",
       "pdf_url": null
     },
     {
       "rank": 2,
-      "symbol": "XPG",
-      "score": 3,
+      "symbol": "NCL",
+      "score": 4,
       "tags": [
-        "งบโตเซอร์ไพรส์"
+        "ได้งานใหญ่"
       ],
-      "headline": "XPG โชว์กำไร 9 เดือนทะลุ 250 ล้านบาท โต 60% พร้อมตั้งเป้ารายได้ปี 69 แตะ 1,100 ล้านบาท",
+      "headline": "NCL คว้างาน “กองทัพบก” มูลค่า 26.95 ล้านบาท ขายหุ่นยนต์เก็บกู้วัตถุระเบิด",
       "catalyst_bullets": [
-        "งวด 9 เดือนกวาดรายได้ 742 ล้านบาท และกำไรสุทธิโต 60% ทะลุ 250 ล้านบาท สูงกว่าทั้งปี 2568",
-        "ผู้บริหารตั้งเป้ารายได้ปี 2569 โตแตะ 1,100 ล้านบาท โดยอาศัยความแข็งแกร่งของ Ecosystem"
+        "บริษัทย่อยเซ็นสัญญากรมสรรพาวุธทหารบก ขายหุ่นยนต์เก็บกู้วัตถุระเบิด มูลค่า 26.95 ล้านบาท",
+        "กำหนดกรอบเวลาดำเนินงานส่งมอบภายใน 300 วัน"
       ],
       "key_numbers": {
-        "revenue_mb": 742.0,
+        "revenue_mb": null,
         "revenue_yoy_pct": null,
         "revenue_qoq_pct": null,
-        "net_profit_mb": 250.0,
-        "net_profit_yoy_pct": 60.0,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
         "net_profit_qoq_pct": null,
-        "deal_value_mb": null
+        "deal_value_mb": 26.95
       },
       "market_snapshot": {
-        "close_price": 0.49,
-        "pct_change_1d": -2.0,
-        "pct_change_5d": -2.0,
-        "vol_ratio_5d": 0.35
+        "close_price": 0.05,
+        "pct_change_1d": 0.0,
+        "pct_change_5d": 0.0,
+        "vol_ratio_5d": 0.65
       },
       "sell_on_fact_risk": "LOW",
-      "sell_on_fact_reason": "ราคา 5 วันปรับลดลง -2.0% ยังไม่มีการไล่ราคาเก็งกำไร",
-      "red_flags": [
-        "เป้าหมายรายได้ปี 2569-2570 เป็นเพียงการคาดการณ์ของผู้บริหาร ข่าวลือไม่มีตัวเลขยืนยันสัญญาทางธุรกิจที่แน่นอน"
-      ],
-      "source_url": "https://hoonsmart.com/archives/451606",
+      "sell_on_fact_reason": "ราคา 5 วันทรงตัว 0.0% ยังไม่ตอบรับข่าวการได้งานใหม่",
+      "red_flags": [],
+      "source_url": "https://www.kaohoon.com/news/886560",
       "pdf_url": null
     },
     {
       "rank": 3,
-      "symbol": "KGEN",
-      "score": 2,
+      "symbol": "SO",
+      "score": 3,
       "tags": [
-        "M&A/ร่วมทุน"
+        "งบโตเซอร์ไพรส์"
       ],
-      "headline": "KGEN ผนึก บุญรอด ซัพพลายเชน ร่วมมือรุกตลาด EV ขนส่งระดับองค์กร",
+      "headline": "SO เร่งเครื่อง Q4/69 ยกระดับธุรกิจ Outsourcing ปักธงรายได้ปี 70 โต 11%",
       "catalyst_bullets": [
-        "ประกาศความร่วมมือกับพันธมิตรกลุ่มบุญรอด ซัพพลายเชน เพื่อขยายฐานธุรกิจสู่กลุ่มยานยนต์ไฟฟ้าเชิงพาณิชย์"
+        "ตั้งเป้ารายได้ปี 2570 แตะระดับ 3,215 ล้านบาท หรือเติบโต 11%",
+        "ยกระดับธุรกิจ Outsourcing ดึง AI-Data-Automation ขยาย Ecosystem ใน Q4/2569"
       ],
       "key_numbers": {
-        "revenue_mb": null,
-        "revenue_yoy_pct": null,
+        "revenue_mb": 3215.0,
+        "revenue_yoy_pct": 11.0,
         "revenue_qoq_pct": null,
         "net_profit_mb": null,
         "net_profit_yoy_pct": null,
@@ -97,29 +96,29 @@
         "deal_value_mb": null
       },
       "market_snapshot": {
-        "close_price": 2.14,
-        "pct_change_1d": -1.83,
-        "pct_change_5d": 7.0,
-        "vol_ratio_5d": 0.58
+        "close_price": 4.6,
+        "pct_change_1d": 1.32,
+        "pct_change_5d": 1.77,
+        "vol_ratio_5d": 0.68
       },
-      "sell_on_fact_risk": "MEDIUM",
-      "sell_on_fact_reason": "ราคา 5 วันปรับตัวขึ้น +7.00% เริ่มมีแรงเก็งกำไรสะสมก่อนหน้า",
-      "red_flags": [
-        "ข่าวลือไม่มีตัวเลขยืนยันมูลค่าโครงการหรือกรอบระยะเวลาสร้างรายได้ที่ชัดเจน"
-      ],
-      "source_url": "https://hoonsmart.com/archives/451633",
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันปรับขึ้น 1.77% อยู่ในเกณฑ์ต่ำ ความเสี่ยง Sell-on-Fact ต่ำ",
+      "red_flags": [],
+      "source_url": "https://hoonsmart.com/archives/451866",
       "pdf_url": null
     },
     {
       "rank": 4,
-      "symbol": "TRUE",
+      "symbol": "EA",
       "score": 2,
       "tags": [
-        "M&A/ร่วมทุน"
+        "ระวังเพิ่มทุน",
+        "Turnaround"
       ],
-      "headline": "TRUE จับมือ ดิสนีย์ ประเทศไทย เปิดตัวแคมเปญ Truly Magical",
+      "headline": "EA ! มั่นใจแปลงหนี้เป็นทุน TSB ลดหนี้-ดอกเบี้ย-บริการรถต่อเนื่อง",
       "catalyst_bullets": [
-        "ร่วมมือกับแบรนด์ระดับโลกเพื่อขยายฐานลูกค้าและสร้างประสบการณ์พิเศษผ่านผลิตภัณฑ์ทรูและดีแทค"
+        "เตรียมขอมติผู้ถือหุ้น 4 ธ.ค. นี้ เพื่อแปลงหนี้เป็นทุนใน TSB หวังลดภาระหนี้และดอกเบี้ยจ่าย",
+        "หลังแปลงหนี้ กลุ่ม EA ร่วมกับ BYD จะถือหุ้นบุริมสิทธิ์รวม 49% และมีสิทธิรับเงินปันผล 40.69%"
       ],
       "key_numbers": {
         "revenue_mb": null,
@@ -131,17 +130,120 @@
         "deal_value_mb": null
       },
       "market_snapshot": {
-        "close_price": 12.8,
-        "pct_change_1d": 0.0,
-        "pct_change_5d": 0.0,
-        "vol_ratio_5d": 0.54
+        "close_price": 2.44,
+        "pct_change_1d": -3.17,
+        "pct_change_5d": -4.69,
+        "vol_ratio_5d": 0.4
       },
       "sell_on_fact_risk": "LOW",
-      "sell_on_fact_reason": "ราคา 5 วันทรงตัว 0.00% ไม่มีการตอบสนองล่วงหน้า",
+      "sell_on_fact_reason": "ราคา 5 วันปรับตัวลดลง -4.69% ไม่มีความเสี่ยงขายทำกำไร แต่เผชิญแรงกดดันเรื่องการปรับโครงสร้างหนี้",
       "red_flags": [
-        "เป็นเพียงแคมเปญการตลาด ขาดตัวเลขประมาณการรายได้หรือกำไรที่เพิ่มขึ้นอย่างมีนัยสำคัญ"
+        "แปลงหนี้เป็นทุน"
       ],
-      "source_url": "https://hoonsmart.com/archives/451664",
+      "source_url": "https://hoonsmart.com/archives/451755",
+      "pdf_url": null
+    },
+    {
+      "rank": 5,
+      "symbol": "TTCL",
+      "score": 2,
+      "tags": [
+        "Turnaround"
+      ],
+      "headline": "TTCL แจ้ง “ศาลล้มละลายกลาง” สั่งฟื้นฟูกิจการ พ่วงแต่งตั้งบริษัทเป็นผู้ทำแผน",
+      "catalyst_bullets": [
+        "ศาลล้มละลายกลางมีคำสั่งให้ฟื้นฟูกิจการ",
+        "บริษัทได้รับแต่งตั้งเป็นผู้ทำแผนฟื้นฟูกิจการอย่างเป็นทางการ"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 0.08,
+        "pct_change_1d": 0.0,
+        "pct_change_5d": 0.0,
+        "vol_ratio_5d": null
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันไม่มีการเปลี่ยนแปลง ปริมาณการซื้อขายเป็น 0",
+      "red_flags": [
+        "ศาลล้มละลายกลางสั่งฟื้นฟูกิจการ"
+      ],
+      "source_url": "https://www.kaohoon.com/news/886477",
+      "pdf_url": null
+    },
+    {
+      "rank": 6,
+      "symbol": "TCAP",
+      "score": 2,
+      "tags": [
+        "Sell-on-Fact"
+      ],
+      "headline": "“โรบอทเทรด” กินวอลุ่มตลาด 45% แรงขาย TCAP กดหุ้นปิดร่วง 5%",
+      "catalyst_bullets": [
+        "เผชิญแรงขายหนักผ่าน Program Trading มูลค่า 341.20 ล้านบาท",
+        "สัดส่วนแรงขายโรบอทเทรดคิดเป็น 59.67% ของมูลค่าซื้อขายกระดาน Auto Matching กดราคาปิดลบ 5%"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": 341.2
+      },
+      "market_snapshot": {
+        "close_price": 75.5,
+        "pct_change_1d": -5.03,
+        "pct_change_5d": -0.66,
+        "vol_ratio_5d": 3.1
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันติดลบ -0.66% แต่มีแรงขายหนาแน่นผิดปกติกดดันระยะสั้น",
+      "red_flags": [],
+      "source_url": "https://www.kaohoon.com/news/886565",
+      "pdf_url": null
+    },
+    {
+      "rank": 7,
+      "symbol": "EMPIRE",
+      "score": 1,
+      "tags": [
+        "งบต่ำคาด/ขาดทุน"
+      ],
+      "headline": "“เพาเวอร์ไลน์” ฟ้อง EMPIRE เรียก 387 ล้านบาท ปมข้อพิพาท “งานระบบปรับอากาศ”",
+      "catalyst_bullets": [
+        "ถูกคู่สัญญา POWERLINE ยื่นฟ้องเรียกค่าเสียหายจำนวน 387.19 ล้านบาท ปมผิดสัญญางานระบบปรับอากาศ",
+        "ศาลนัดชี้สองสถานวันที่ 25 ม.ค. 2570 ขณะที่ราคาหุ้นดิ่งลงแรงตอบรับความเสี่ยงคดีความ"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": 387.19
+      },
+      "market_snapshot": {
+        "close_price": 0.13,
+        "pct_change_1d": -31.58,
+        "pct_change_5d": -35.0,
+        "vol_ratio_5d": 5.58
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันดิ่งลงแรง -35.0% รับรู้ข่าวลบอย่างหนัก",
+      "red_flags": [
+        "ถูกฟ้องร้องเรียกค่าเสียหาย 387.19 ล้านบาท"
+      ],
+      "source_url": "https://www.kaohoon.com/news/886563",
       "pdf_url": null
     }
   ]
