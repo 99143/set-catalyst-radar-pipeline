@@ -2,8 +2,147 @@
   "brief_id": "2026-12-02_AM",
   "brief_date": "2026-12-02",
   "session": "AM",
-  "generated_at": "2026-12-02T08:17:21+07:00",
+  "generated_at": "2026-12-02T10:06:58+07:00",
   "model_used": "gemini-3.8-flash",
-  "market_note": "ไม่พบข่าวแจ้งตลาดที่มีนัยสำคัญในช่วงเวลานี้",
-  "items": []
+  "market_note": "ภาพรวมตลาดรอบเช้ามีประเด็นข่าวจำกัด โดยมี TTB โดดเด่นสุดจากการปิดโครงการซื้อหุ้นคืนครบ 3.5 หมื่นล้านบาท หนุน EPS และ DPS ในระยะยาว ขณะที่ XPG เผยผลประกอบการ 9 เดือนกำไรเติบโตเด่น ส่วน KGEN และ TRUE มีความร่วมมือทางธุรกิจแต่ยังขาดรายละเอียดมูลค่าดีลที่ชัดเจน",
+  "items": [
+    {
+      "rank": 1,
+      "symbol": "TTB",
+      "score": 4,
+      "tags": [
+        "ซื้อหุ้นคืน"
+      ],
+      "headline": "TTB ปิดโครงการซื้อหุ้นคืนครบ 35,000 ล้านบาท เร็วกว่าแผน 2 ปี",
+      "catalyst_bullets": [
+        "ซื้อหุ้นคืนครบวงเงิน 35,000 ล้านบาท จำนวน 15,423 ล้านหุ้น (ราว 16% ของหุ้นทั้งหมด) ที่ราคาเฉลี่ย 2.27 บาท",
+        "หนุนสัดส่วนกำไรต่อหุ้น (EPS) และผลตอบแทนเงินปันผล (DPS) สูงขึ้น ขณะที่ CAR ยังคงแข็งแกร่งเหนือ 19%"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": 35000.0
+      },
+      "market_snapshot": {
+        "close_price": 2.68,
+        "pct_change_1d": -1.47,
+        "pct_change_5d": 0.75,
+        "vol_ratio_5d": 0.49
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันขยับขึ้นเพียง 0.75% ไม่มีการเก็งกำไรล่วงหน้ารุนแรง",
+      "red_flags": [
+        "การซื้อหุ้นคืนสิ้นสุดลงแล้ว ทำให้แรงซื้อหนุนราคาจากกองทุนซื้อหุ้นคืนของธนาคารหมดลง"
+      ],
+      "source_url": "https://hoonsmart.com/archives/451604",
+      "pdf_url": null
+    },
+    {
+      "rank": 2,
+      "symbol": "XPG",
+      "score": 3,
+      "tags": [
+        "งบโตเซอร์ไพรส์"
+      ],
+      "headline": "XPG โชว์กำไร 9 เดือนทะลุ 250 ล้านบาท โต 60% พร้อมตั้งเป้ารายได้ปี 69 แตะ 1,100 ล้านบาท",
+      "catalyst_bullets": [
+        "งวด 9 เดือนกวาดรายได้ 742 ล้านบาท และกำไรสุทธิโต 60% ทะลุ 250 ล้านบาท สูงกว่าทั้งปี 2568",
+        "ผู้บริหารตั้งเป้ารายได้ปี 2569 โตแตะ 1,100 ล้านบาท โดยอาศัยความแข็งแกร่งของ Ecosystem"
+      ],
+      "key_numbers": {
+        "revenue_mb": 742.0,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": 250.0,
+        "net_profit_yoy_pct": 60.0,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 0.49,
+        "pct_change_1d": -2.0,
+        "pct_change_5d": -2.0,
+        "vol_ratio_5d": 0.35
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันปรับลดลง -2.0% ยังไม่มีการไล่ราคาเก็งกำไร",
+      "red_flags": [
+        "เป้าหมายรายได้ปี 2569-2570 เป็นเพียงการคาดการณ์ของผู้บริหาร ข่าวลือไม่มีตัวเลขยืนยันสัญญาทางธุรกิจที่แน่นอน"
+      ],
+      "source_url": "https://hoonsmart.com/archives/451606",
+      "pdf_url": null
+    },
+    {
+      "rank": 3,
+      "symbol": "KGEN",
+      "score": 2,
+      "tags": [
+        "M&A/ร่วมทุน"
+      ],
+      "headline": "KGEN ผนึก บุญรอด ซัพพลายเชน ร่วมมือรุกตลาด EV ขนส่งระดับองค์กร",
+      "catalyst_bullets": [
+        "ประกาศความร่วมมือกับพันธมิตรกลุ่มบุญรอด ซัพพลายเชน เพื่อขยายฐานธุรกิจสู่กลุ่มยานยนต์ไฟฟ้าเชิงพาณิชย์"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 2.14,
+        "pct_change_1d": -1.83,
+        "pct_change_5d": 7.0,
+        "vol_ratio_5d": 0.58
+      },
+      "sell_on_fact_risk": "MEDIUM",
+      "sell_on_fact_reason": "ราคา 5 วันปรับตัวขึ้น +7.00% เริ่มมีแรงเก็งกำไรสะสมก่อนหน้า",
+      "red_flags": [
+        "ข่าวลือไม่มีตัวเลขยืนยันมูลค่าโครงการหรือกรอบระยะเวลาสร้างรายได้ที่ชัดเจน"
+      ],
+      "source_url": "https://hoonsmart.com/archives/451633",
+      "pdf_url": null
+    },
+    {
+      "rank": 4,
+      "symbol": "TRUE",
+      "score": 2,
+      "tags": [
+        "M&A/ร่วมทุน"
+      ],
+      "headline": "TRUE จับมือ ดิสนีย์ ประเทศไทย เปิดตัวแคมเปญ Truly Magical",
+      "catalyst_bullets": [
+        "ร่วมมือกับแบรนด์ระดับโลกเพื่อขยายฐานลูกค้าและสร้างประสบการณ์พิเศษผ่านผลิตภัณฑ์ทรูและดีแทค"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 12.8,
+        "pct_change_1d": 0.0,
+        "pct_change_5d": 0.0,
+        "vol_ratio_5d": 0.54
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันทรงตัว 0.00% ไม่มีการตอบสนองล่วงหน้า",
+      "red_flags": [
+        "เป็นเพียงแคมเปญการตลาด ขาดตัวเลขประมาณการรายได้หรือกำไรที่เพิ่มขึ้นอย่างมีนัยสำคัญ"
+      ],
+      "source_url": "https://hoonsmart.com/archives/451664",
+      "pdf_url": null
+    }
+  ]
 }
