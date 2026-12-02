@@ -1,0 +1,8 @@
+# Pinned production dependencies for SET Catalyst Radar Pipeline (Python 3.11+)
+google-genai==1.50.0
+requests==2.32.3
+beautifulsoup4==4.13.4
+yfinance==1.8.0
+jsonschema==4.23.0
+python-dotenv==1.1.0
+pytest==8.3.5

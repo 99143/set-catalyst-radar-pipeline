@@ -1,0 +1,101 @@
+{
+  "_note": "Example fixture data for --dry-run and automated testing only (NOT real live market data).",
+  "news": [
+    {
+      "symbol": "ELEC1",
+      "headline": "สรุปผลการดำเนินงาน (F45) ไตรมาส 3 กำไรสุทธิ 420 ลบ. โต +120% YoY จาก GPM ขยายตัวและ Backlog ใหม่",
+      "category": "F45 / งบการเงิน",
+      "published_at": "2026-12-01T08:15:00+07:00",
+      "summary_text": "รายได้รวม 2,150 ลบ. (+28.5% YoY, +12.0% QoQ) กำไรสุทธิ 420 ลบ. (+120.0% YoY, +45.0% QoQ) อัตรากำไรขั้นต้นเพิ่มขึ้นเป็น 19.8% พร้อม Backlog รอรับรู้รายได้ 3,200 ลบ.",
+      "source_url": "https://www.set.or.th/th/market/news-and-alert/newsdetails?id=example-elec1",
+      "pdf_url": "https://www.set.or.th/dat/mds_news/news/example-elec1-mda.pdf"
+    },
+    {
+      "symbol": "INFRA2",
+      "headline": "แจ้งลงนามสัญญาก่อสร้างโครงสร้างพื้นฐานภาครัฐ มูลค่า 4,850 ลบ.",
+      "category": "ข่าวสารสำคัญ / ได้งานใหม่",
+      "published_at": "2026-12-01T08:30:00+07:00",
+      "summary_text": "บริษัทลงนามสัญญาโครงการโครงสร้างพื้นฐานภาครัฐ มูลค่าโครงการ 4,850 ลบ. ระยะเวลาก่อสร้าง 24 เดือน หนุน Backlog ทำจุดสูงสุดใหม่",
+      "source_url": "https://www.set.or.th/th/market/news-and-alert/newsdetails?id=example-infra2",
+      "pdf_url": null
+    },
+    {
+      "symbol": "TECH3",
+      "headline": "แจ้งมติบอร์ดอนุมัติโครงการซื้อหุ้นคืนวงเงิน 500 ลบ. และจ่ายปันผลพิเศษ 0.35 บาท/หุ้น",
+      "category": "มติคณะกรรมการ",
+      "published_at": "2026-12-01T08:40:00+07:00",
+      "summary_text": "คณะกรรมการอนุมัติซื้อหุ้นคืนเพื่อบริหารทางการเงินไม่เกิน 500 ลบ. พร้อมประกาศจ่ายปันผลพิเศษ 0.35 บาทต่อหุ้น หลังกระแสเงินสดแข็งแกร่ง",
+      "source_url": "https://www.set.or.th/th/market/news-and-alert/newsdetails?id=example-tech3",
+      "pdf_url": null
+    },
+    {
+      "symbol": "SPEC4",
+      "headline": "ชี้แจงผลการดำเนินงานพลิกมีกำไร 180 ลบ. แต่ส่วนใหญ่มาจากกำไรขายสินทรัพย์ 150 ลบ.",
+      "category": "MD&A",
+      "published_at": "2026-12-01T07:55:00+07:00",
+      "summary_text": "รายได้รวม 980 ลบ. (+5.0% YoY, +2.0% QoQ) กำไรสุทธิ 180 ลบ. (+80.0% YoY) โดยมีกำไรพิเศษจากการขายสินทรัพย์ครั้งเดียว 150 ลบ. และราคาหุ้น 5 วันล่าสุดปรับขึ้นมากว่า +12.5%",
+      "source_url": "https://www.set.or.th/th/market/news-and-alert/newsdetails?id=example-spec4",
+      "pdf_url": null
+    },
+    {
+      "symbol": "DILUT5",
+      "headline": "แจ้งมติเพิ่มทุนแบบ RO อัตรา 2:1 พ่วงแจก Warrant เพื่อชำระหนี้ระยะสั้น",
+      "category": "การเพิ่มทุน",
+      "published_at": "2026-12-01T08:45:00+07:00",
+      "summary_text": "บอร์ดมีมติเสนอขายหุ้นเพิ่มทุนแก่ผู้ถือหุ้นเดิม (RO) อัตรา 2 หุ้นเดิมต่อ 1 หุ้นใหม่ พร้อมออก Warrant ฟรี เพื่อนำเงินไปชำระคืนหนี้และเสริมสภาพคล่อง",
+      "source_url": "https://www.set.or.th/th/market/news-and-alert/newsdetails?id=example-dilut5",
+      "pdf_url": null
+    },
+    {
+      "symbol": "NOISE6",
+      "headline": "แจ้งวันหยุดทำการประจำปี 2570 ของบริษัท",
+      "category": "ข่าวทั่วไป",
+      "published_at": "2026-12-01T08:05:00+07:00",
+      "summary_text": "บริษัทขอแจ้งวันหยุดทำการประจำปีตามประกาศธนาคารแห่งประเทศไทย",
+      "source_url": "https://www.set.or.th/th/market/news-and-alert/newsdetails?id=example-noise6",
+      "pdf_url": null
+    }
+  ],
+  "market_snapshots": {
+    "ELEC1": {
+      "close_price": 12.4,
+      "pct_change_1d": 2.48,
+      "pct_change_5d": 4.2,
+      "volume": 18500000,
+      "vol_ratio_5d": 1.85,
+      "market_cap_mb": 14800.0
+    },
+    "INFRA2": {
+      "close_price": 8.75,
+      "pct_change_1d": 1.74,
+      "pct_change_5d": 6.06,
+      "volume": 9200000,
+      "vol_ratio_5d": 1.42,
+      "market_cap_mb": 9500.0
+    },
+    "TECH3": {
+      "close_price": 24.5,
+      "pct_change_1d": 0.82,
+      "pct_change_5d": 2.08,
+      "volume": 4100000,
+      "vol_ratio_5d": 1.15,
+      "market_cap_mb": 22000.0
+    },
+    "SPEC4": {
+      "close_price": 5.4,
+      "pct_change_1d": 4.85,
+      "pct_change_5d": 12.5,
+      "volume": 32000000,
+      "vol_ratio_5d": 3.1,
+      "market_cap_mb": 4200.0
+    },
+    "DILUT5": {
+      "close_price": 1.82,
+      "pct_change_1d": -3.19,
+      "pct_change_5d": -5.21,
+      "volume": 45000000,
+      "vol_ratio_5d": 2.4,
+      "market_cap_mb": 3100.0
+    }
+  }
+}
