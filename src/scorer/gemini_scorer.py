@@ -13,7 +13,6 @@ from typing import Any, Callable, Sequence
 from src.models import (
     ALLOWED_RISKS,
     ALLOWED_TAGS,
-    PROMPT_1_RESPONSE_SCHEMA,
     MarketSnapshot,
     NewsItem,
     normalize_symbol,
@@ -24,6 +23,80 @@ from src.models import (
 logger = logging.getLogger(__name__)
 ICT_TZ = timezone(timedelta(hours=7))
 DEFAULT_GEMINI_MODEL = "gemini-3.8-flash"
+
+# Lean JSON Schema for Gemini Structured Outputs (response_json_schema).
+# Intentionally omits min/max bounds, minItems/maxItems, long Thai enums, patterns,
+# and descriptions to avoid Gemini's "constraint has too many states for serving" 400 error.
+# Strict domain validation (tags, risk enum, ranges, URLs) is enforced in _build_validated_brief().
+PROMPT_1_GEMINI_API_SCHEMA: dict[str, Any] = {
+    "type": "object",
+    "required": ["market_note", "items"],
+    "properties": {
+        "market_note": {"type": "string"},
+        "items": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "required": [
+                    "rank",
+                    "symbol",
+                    "score",
+                    "tags",
+                    "headline",
+                    "catalyst_bullets",
+                    "key_numbers",
+                    "sell_on_fact_risk",
+                    "sell_on_fact_reason",
+                    "red_flags",
+                    "source_url",
+                ],
+                "properties": {
+                    "rank": {"type": "integer"},
+                    "symbol": {"type": "string"},
+                    "score": {"type": "integer"},
+                    "tags": {
+                        "type": "array",
+                        "items": {"type": "string"},
+                    },
+                    "headline": {"type": "string"},
+                    "catalyst_bullets": {
+                        "type": "array",
+                        "items": {"type": "string"},
+                    },
+                    "key_numbers": {
+                        "type": "object",
+                        "required": [
+                            "revenue_mb",
+                            "revenue_yoy_pct",
+                            "revenue_qoq_pct",
+                            "net_profit_mb",
+                            "net_profit_yoy_pct",
+                            "net_profit_qoq_pct",
+                            "deal_value_mb",
+                        ],
+                        "properties": {
+                            "revenue_mb": {"type": ["number", "null"]},
+                            "revenue_yoy_pct": {"type": ["number", "null"]},
+                            "revenue_qoq_pct": {"type": ["number", "null"]},
+                            "net_profit_mb": {"type": ["number", "null"]},
+                            "net_profit_yoy_pct": {"type": ["number", "null"]},
+                            "net_profit_qoq_pct": {"type": ["number", "null"]},
+                            "deal_value_mb": {"type": ["number", "null"]},
+                        },
+                    },
+                    "sell_on_fact_risk": {"type": "string"},
+                    "sell_on_fact_reason": {"type": "string"},
+                    "red_flags": {
+                        "type": "array",
+                        "items": {"type": "string"},
+                    },
+                    "source_url": {"type": ["string", "null"]},
+                    "pdf_url": {"type": ["string", "null"]},
+                },
+            },
+        },
+    },
+}
 
 _RETRYABLE_ERROR_MARKERS: tuple[str, ...] = (
     "429",
@@ -333,7 +406,7 @@ class GeminiScorer:
                 PROMPT_1_SYSTEM_INSTRUCTION,
                 user_prompt,
                 self.temperature,
-                PROMPT_1_RESPONSE_SCHEMA,
+                PROMPT_1_GEMINI_API_SCHEMA,
             )
         else:
             raw_text = self._call_gemini_api(user_prompt)
@@ -372,7 +445,7 @@ class GeminiScorer:
             system_instruction=PROMPT_1_SYSTEM_INSTRUCTION,
             temperature=self.temperature,
             response_mime_type="application/json",
-            response_json_schema=PROMPT_1_RESPONSE_SCHEMA,
+            response_json_schema=PROMPT_1_GEMINI_API_SCHEMA,
         )
 
         last_exc: Exception | None = None
