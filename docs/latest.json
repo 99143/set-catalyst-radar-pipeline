@@ -1,23 +1,22 @@
 {
-  "brief_id": "2026-12-03_AM",
+  "brief_id": "2026-12-03_PM",
   "brief_date": "2026-12-03",
-  "session": "AM",
-  "generated_at": "2026-12-03T06:35:18+07:00",
+  "session": "PM",
+  "generated_at": "2026-12-03T19:50:37+07:00",
   "model_used": "gemini-3.8-flash",
-  "market_note": "ตลาดเช้านี้จับตารายการบิ๊กล็อตของ TTB หลัง ING เทขายเข้าโครงการซื้อหุ้นคืนครบโควตาก่อนกำหนด ขณะที่กลุ่มนิคม WHA มีแรงหนุนลุ้นผลงาน Q4 เติบโตจากการโอนสินทรัพย์เข้า REITs ด้านประเด็นความเสี่ยงต้องระวัง EMPIRE ที่เผชิญคดีฟ้องร้องมูลค่าสูงและแรงขายกดดันจาก Program Trading ใน TCAP",
+  "market_note": "ตลาดหุ้นไทยปิดบวกแรง 20.03 จุด ที่ระดับ 1,477.07 จุด โดยมี DELTA เป็นหัวหอกผลักดันดัชนีเกือบ 16 จุดจากกระแสหุ้นแม่ไต้หวันและบาทอ่อน ด้านประเด็นรายตัวส่วนใหญ่เป็นความร่วมมือทางธุรกิจ (OR, KGEN) และแผนขยายคลังสินค้า (III) ขณะที่ข่าว AQUA25NA ส่งสัญญาณเตือนความเสี่ยงด้านสภาพคล่องหุ้นกู้",
   "items": [
     {
       "rank": 1,
-      "symbol": "TTB",
-      "score": 4,
+      "symbol": "DELTA",
+      "score": 3,
       "tags": [
-        "ซื้อหุ้นคืน"
+        "Sell-on-Fact"
       ],
-      "headline": "ING ขายบิ๊กล็อต TTB 1.4 หมื่นล้าน หนุนโครงการซื้อหุ้นคืนรอบ 5 ครบวงเงิน 35,000 ลบ. เร็วกว่าแผน 2 ปี",
+      "headline": "หุ้นปิดพุ่ง 20 จุด DELTA ขึ้นแรง 9% หนุน SET ต่างชาติซื้อ 1,117 ล้าน",
       "catalyst_bullets": [
-        "ING Bank ขายบิ๊กล็อต 5,404.71 ล้านหุ้น (5.52%) ที่ราคาเฉลี่ย 2.60 บาท รวม 14,053 ล้านบาท",
-        "หุ้นถูกซื้อเข้าโครงการซื้อหุ้นคืนรอบที่ 5 ส่งผลให้โครงการครบเต็มวงเงิน 35,000 ล้านบาท เร็วกว่าแผนเดิม 2 ปี",
-        "ลด overhang หุ้นจากผู้ถือหุ้นต่างชาติรายใหญ่"
+        "ราคาหุ้นปิดพุ่งแรง 9.14% อยู่ที่ 191.00 บาท ช่วยหนุนดัชนี SET เพิ่มขึ้นเกือบ 16 จุด",
+        "ปรับขึ้นตามแรงหนุนของหุ้นแม่ในไต้หวันและอานิสงส์เงินบาทอ่อนค่า โดยมีปริมาณซื้อขายหนาแน่นผิดปกติ (Volume Ratio 1.71 เท่า)"
       ],
       "key_numbers": {
         "revenue_mb": null,
@@ -26,105 +25,73 @@
         "net_profit_mb": null,
         "net_profit_yoy_pct": null,
         "net_profit_qoq_pct": null,
-        "deal_value_mb": 14053.0
+        "deal_value_mb": null
       },
       "market_snapshot": {
-        "close_price": 2.66,
-        "pct_change_1d": -0.75,
-        "pct_change_5d": 2.31,
-        "vol_ratio_5d": 0.89
+        "close_price": 191.0,
+        "pct_change_1d": 9.14,
+        "pct_change_5d": 13.02,
+        "vol_ratio_5d": 1.71
       },
-      "sell_on_fact_risk": "LOW",
-      "sell_on_fact_reason": "ราคา 5 วันขยับขึ้นเพียง 2.31% ยังไม่สะท้อนประเด็นบวกอย่างร้อนแรง",
-      "red_flags": [],
-      "source_url": "https://hoonsmart.com/archives/451882",
+      "sell_on_fact_risk": "HIGH",
+      "sell_on_fact_reason": "ราคา 5 วันพุ่งขึ้นแรงถึง +13.02% เกินเกณฑ์ 10% สะท้อนความเสี่ยง Sell-on-Fact สูงมากหากกระแสเริ่มแผ่ว",
+      "red_flags": [
+        "ราคา 5 วันปรับขึ้นเกิน +10% เสี่ยงถูกเทขายทำกำไร",
+        "ปรับขึ้นตามกระแสหุ้นแม่ไต้หวันและค่าเงิน ไม่มีข้อมูลงบการเงินรองรับ"
+      ],
+      "source_url": "https://hoonsmart.com/archives/452013",
       "pdf_url": null
     },
     {
       "rank": 2,
-      "symbol": "WHA",
-      "score": 4,
+      "symbol": "III",
+      "score": 3,
       "tags": [
-        "งบโตเซอร์ไพรส์"
+        "ได้งานใหญ่"
       ],
-      "headline": "WHA คงเป้าปี 69 ส่งสัญญาณ Q4 โตเด่นรับไฮซีซั่นโอนสินทรัพย์เข้า REITs",
+      "headline": "‘ทริพเพิล ไอ’บุกลงทุนเร่งโตปี 70 เพิ่มคลังสินค้าอันตราย-เคมีภัณฑ์เป็น 36,000 ตร.ม.",
       "catalyst_bullets": [
-        "คงเป้าหมายผลการดำเนินงานปี 2569 พร้อมส่งสัญญาณ Q4/69 โตแรงต่อเนื่องทุกกลุ่มธุรกิจ",
-        "เตรียมบันทึกรายได้ขายสินทรัพย์เข้ากองทรัสต์ REITs ในไตรมาส 4",
-        "ไตรมาส 3/2569 โชว์กำไรปกติ 734 ล้านบาท เติบโต 15% YoY"
+        "เตรียมลงทุนขยายพื้นที่คลังสินค้าอันตรายและเคมีภัณฑ์เพิ่ม 5,000 ตร.ม. สู่ 36,000 ตร.ม. ในช่วงต้นปี 2570",
+        "รองรับการเติบโตของดีมานด์จากทั้งฐานลูกค้าเดิมและกลุ่มลูกค้ารายใหม่"
       ],
       "key_numbers": {
         "revenue_mb": null,
         "revenue_yoy_pct": null,
         "revenue_qoq_pct": null,
-        "net_profit_mb": 734.0,
-        "net_profit_yoy_pct": 15.0,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
         "net_profit_qoq_pct": null,
         "deal_value_mb": null
       },
       "market_snapshot": {
-        "close_price": 4.34,
-        "pct_change_1d": -2.25,
-        "pct_change_5d": 0.93,
-        "vol_ratio_5d": 0.37
+        "close_price": 4.36,
+        "pct_change_1d": 0.93,
+        "pct_change_5d": 1.4,
+        "vol_ratio_5d": 1.3
       },
       "sell_on_fact_risk": "LOW",
-      "sell_on_fact_reason": "ราคา 5 วันทรงตัวบวกเพียง 0.93% และราคา 1 วันปรับลง 2.25%",
+      "sell_on_fact_reason": "ราคา 5 วันขยับขึ้นเพียง +1.40% ยังไม่สะท้อนการเก็งกำไรโครงการล่วงหน้า",
       "red_flags": [
-        "ขายสินทรัพย์"
+        "เป็นแผนลงทุนระยะยาวต้นปี 2570 ยังไม่ระบุมูลค่าเงินลงทุนและกรอบเวลาการรับรู้รายได้"
       ],
-      "source_url": "https://hoonsmart.com/archives/451873",
+      "source_url": "https://hoonsmart.com/archives/452000",
       "pdf_url": null
     },
     {
       "rank": 3,
-      "symbol": "NCL",
+      "symbol": "KGEN",
       "score": 3,
       "tags": [
-        "ได้งานใหญ่"
+        "M&A/ร่วมทุน"
       ],
-      "headline": "NCL เซ็นสัญญากรมสรรพาวุธทหารบก ขายหุ่นยนต์กู้ระเบิด 26.95 ล้านบาท",
+      "headline": "KGEN x DHL ขับเคลื่อนโลจิสติกส์สีเขียว Geely Farizon",
       "catalyst_bullets": [
-        "บริษัทย่อยลงนามขายหุ่นยนต์เก็บกู้วัตถุระเบิดขนาดกลางให้กองทัพบก",
-        "มูลค่าสัญญา 26.95 ล้านบาท ระยะเวลาดำเนินงาน 300 วัน",
-        "ช่วยเพิ่มแบ็กล็อกงานภาครัฐ"
+        "ผนึกกำลังกับ DHL eCommerce Thailand นำรถ Geely Farizon เข้าให้บริการในฝูงรถขนส่งพัสดุ",
+        "สร้างความร่วมมือผลักดันระบบโลจิสติกส์สีเขียวด้วยยานยนต์ไฟฟ้า"
       ],
       "key_numbers": {
         "revenue_mb": null,
         "revenue_yoy_pct": null,
-        "revenue_qoq_pct": null,
-        "net_profit_mb": null,
-        "net_profit_yoy_pct": null,
-        "net_profit_qoq_pct": null,
-        "deal_value_mb": 26.95
-      },
-      "market_snapshot": {
-        "close_price": 0.05,
-        "pct_change_1d": 0.0,
-        "pct_change_5d": 0.0,
-        "vol_ratio_5d": 0.41
-      },
-      "sell_on_fact_risk": "LOW",
-      "sell_on_fact_reason": "ราคา 5 วันไม่เปลี่ยนแปลง (0.0%)",
-      "red_flags": [],
-      "source_url": "https://www.kaohoon.com/news/886560",
-      "pdf_url": null
-    },
-    {
-      "rank": 4,
-      "symbol": "SO",
-      "score": 3,
-      "tags": [
-        "ได้งานใหญ่"
-      ],
-      "headline": "SO ลุย Q4 ยกระดับ Outsourcing ปักธงเป้ารายได้ปี 70 แตะ 3,215 ล้านบาท โต 11%",
-      "catalyst_bullets": [
-        "ขับเคลื่อนไตรมาส 4/69 สู่โมเดล Next Standard of Outsourcing นำ AI-Data-Automation เชื่อม 4 กลุ่มธุรกิจ",
-        "ตั้งเป้าหมายรายได้ปี 2570 เติบโต 11% แตะระดับ 3,215 ล้านบาท"
-      ],
-      "key_numbers": {
-        "revenue_mb": 3215.0,
-        "revenue_yoy_pct": 11.0,
         "revenue_qoq_pct": null,
         "net_profit_mb": null,
         "net_profit_yoy_pct": null,
@@ -132,63 +99,65 @@
         "deal_value_mb": null
       },
       "market_snapshot": {
-        "close_price": 4.6,
-        "pct_change_1d": 1.32,
-        "pct_change_5d": 1.77,
-        "vol_ratio_5d": 0.68
+        "close_price": 2.18,
+        "pct_change_1d": 1.87,
+        "pct_change_5d": 0.0,
+        "vol_ratio_5d": 0.85
       },
       "sell_on_fact_risk": "LOW",
-      "sell_on_fact_reason": "ราคา 5 วันบวกเพียง 1.77% วอลุ่มเทรดยังไม่หนาแน่น",
-      "red_flags": [],
-      "source_url": "https://hoonsmart.com/archives/451866",
+      "sell_on_fact_reason": "ราคา 5 วันทรงตัวที่ 0.00% ไม่มีความเสี่ยง Sell-on-Fact",
+      "red_flags": [
+        "ข่าวไม่ระบุขนาดฝูงรถ มูลค่าสัญญา และตัวเลขผลกระทบต่อกำไร"
+      ],
+      "source_url": "https://hoonsmart.com/archives/452042",
+      "pdf_url": null
+    },
+    {
+      "rank": 4,
+      "symbol": "OR",
+      "score": 3,
+      "tags": [
+        "M&A/ร่วมทุน"
+      ],
+      "headline": "OR จับมือ EnCo ยกระดับประสิทธิภาพพลังงาน หนุนธุรกิจไทยมุ่งสู่ Net Zero",
+      "catalyst_bullets": [
+        "ลงนามความร่วมมือกับ EnCo พัฒนาโซลูชั่นพลังงานสำหรับอาคารพาณิชย์และโรงงานอุตสาหกรรม",
+        "ช่วยกลุ่มลูกค้าลดต้นทุนการดำเนินงานควบคู่ไปกับการขับเคลื่อนเป้าหมาย Net Zero"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 12.45,
+        "pct_change_1d": 0.0,
+        "pct_change_5d": 2.47,
+        "vol_ratio_5d": 0.53
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันปรับขึ้นเพียง +2.47% ไม่มีความเสี่ยงจากการเก็งกำไรเกินจริง",
+      "red_flags": [
+        "เป็นเพียงการลงนามข้อตกลงศึกษาและพัฒนา (MOU) ยังไม่มีมูลค่าดีลและตัวเลขทางการเงิน"
+      ],
+      "source_url": "https://www.kaohoon.com/pr/886947",
       "pdf_url": null
     },
     {
       "rank": 5,
-      "symbol": "TCAP",
-      "score": 2,
-      "tags": [
-        "Sell-on-Fact"
-      ],
-      "headline": "TCAP ร่วง 5% รับแรงกระแทก Program Trading สัดส่วนสูงเกือบ 60%",
-      "catalyst_bullets": [
-        "ถูกเทขายผ่าน Program Trading รวมมูลค่า 341.20 ล้านบาท",
-        "วอลุ่มหุ่นยนต์เทรดคิดเป็นสัดส่วนสูงถึง 59.67% ของมูลค่าซื้อขายรวมของหุ้น",
-        "ฉุดราคาปิดร่วงลง 5.03% วอลุ่มหนาแน่นกว่าค่าเฉลี่ย 5 วัน 3.03 เท่า"
-      ],
-      "key_numbers": {
-        "revenue_mb": null,
-        "revenue_yoy_pct": null,
-        "revenue_qoq_pct": null,
-        "net_profit_mb": null,
-        "net_profit_yoy_pct": null,
-        "net_profit_qoq_pct": null,
-        "deal_value_mb": 341.2
-      },
-      "market_snapshot": {
-        "close_price": 75.5,
-        "pct_change_1d": -5.03,
-        "pct_change_5d": -0.66,
-        "vol_ratio_5d": 3.03
-      },
-      "sell_on_fact_risk": "LOW",
-      "sell_on_fact_reason": "ราคา 5 วันติดลบ 0.66% แต่เผชิญแรงขายฉับพลันในวันล่าสุด",
-      "red_flags": [],
-      "source_url": "https://www.kaohoon.com/news/886565",
-      "pdf_url": null
-    },
-    {
-      "rank": 6,
-      "symbol": "EMPIRE",
+      "symbol": "AQUA25NA",
       "score": 1,
       "tags": [
-        "งบต่ำคาด/ขาดทุน"
+        "ระวังเพิ่มทุน"
       ],
-      "headline": "EMPIRE เผชิญวิกฤตคดีความ โดน เพาเวอร์ไลน์ ยื่นฟ้องเรียกค่าเสียหาย 387.19 ล้านบาท",
+      "headline": "ก.ล.ต. เตือนผู้ถือหุ้นกู้ AQUA25NA ประชุม 9 ธ.ค. โหวตยืดคืนเงินต้น–ผ่อนผันผิดนัด",
       "catalyst_bullets": [
-        "POWERLINE ยื่นฟ้องเรียกค่าเสียหาย 387.19 ล้านบาท ปมผิดสัญญาจ้างระบบปรับอากาศ",
-        "ศาลนัดชี้สองสถานวันที่ 25 มกราคม 2570 บริษัทเตรียมแต่งตั้งทนายสู้คดี",
-        "ราคาหุ้นทรุดหนัก 1 วัน -31.58% และ 5 วันร่วง -35.00%"
+        "ก.ล.ต. แจ้งเตือนผู้ถือหุ้นกู้ประชุมวันที่ 9 ธ.ค. พิจารณาเลื่อนชำระเงินต้นงวดที่ 2 ออกไป 4 เดือน ถึง 30 มี.ค. 70",
+        "ขอผ่อนผันไม่ให้ถือเป็นเหตุผิดนัดชำระหนี้ ส่งสัญญาณปัญหาสภาพคล่องอย่างมีนัยสำคัญ"
       ],
       "key_numbers": {
         "revenue_mb": null,
@@ -197,18 +166,20 @@
         "net_profit_mb": null,
         "net_profit_yoy_pct": null,
         "net_profit_qoq_pct": null,
-        "deal_value_mb": 387.19
+        "deal_value_mb": null
       },
       "market_snapshot": {
-        "close_price": 0.13,
-        "pct_change_1d": -31.58,
-        "pct_change_5d": -35.0,
-        "vol_ratio_5d": 5.57
+        "close_price": null,
+        "pct_change_1d": null,
+        "pct_change_5d": null,
+        "vol_ratio_5d": null
       },
       "sell_on_fact_risk": "LOW",
-      "sell_on_fact_reason": "ราคา 5 วันดิ่งลงแรง -35.00% ไม่มีความเสี่ยง Sell-on-Fact แต่มีความเสี่ยงด้านพื้นฐานรุนแรง",
-      "red_flags": [],
-      "source_url": "https://www.kaohoon.com/news/886563",
+      "sell_on_fact_reason": "เป็นตราสารหนี้ที่ไม่มีข้อมูลราคาตลาดปรับขึ้นก่อนหน้า",
+      "red_flags": [
+        "ขอขยายเวลาชำระคืนเงินต้นและขอผ่อนผันไม่ให้ถือเป็นเหตุผิดนัดหนี้ บ่งชี้ความเสี่ยงด้านสภาพคล่องรุนแรง"
+      ],
+      "source_url": "https://www.kaohoon.com/news/local/886936",
       "pdf_url": null
     }
   ]
