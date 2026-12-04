@@ -1,22 +1,23 @@
 {
-  "brief_id": "2026-12-04_AM",
-  "brief_date": "2026-12-04",
-  "session": "AM",
-  "generated_at": "2026-12-04T09:42:52+07:00",
+  "brief_id": "2026-12-05_PM",
+  "brief_date": "2026-12-05",
+  "session": "PM",
+  "generated_at": "2026-12-05T02:23:53+07:00",
   "model_used": "gemini-3.8-flash",
-  "market_note": "ตลาดเช้านี้ได้รับ Sentiment บวกจากหุ้นกลุ่มชิปและอิเล็กทรอนิกส์ตามตลาดภูมิภาค โดยมีประเด็นมาตรการ TISA และฟันด์โฟลว์ต่างชาติผ่าน NVDR เป็นตัวขับเคลื่อนหลัก หุ้นหลายตัวเริ่มปรับตัวขึ้นมาระดับหนึ่งจึงต้องระวังความเสี่ยงขายทำกำไร",
+  "market_note": "ภาพรวมตลาดมีประเด็นข่าวเฉพาะตัวเด่นในกลุ่มฟื้นฟูโครงสร้างธุรกิจและการปรับพอร์ต โดย EA ผ่านมติแปลงหนี้ TSB เป็นหุ้นบุริมสิทธิ ขณะที่ ITD และ TRUE เคลื่อนไหวขายสินทรัพย์เพื่อตัดขาดทุนและเพิ่มสภาพคล่อง ด้าน DELTA มีความเสี่ยง Sell-on-Fact สูงหลังราคาปรับขึ้นแรง ส่วน CHO เผชิญความเสี่ยงทางกฎหมายคดีล้มละลายที่ต้องติดตามใกล้ชิด",
   "items": [
     {
       "rank": 1,
-      "symbol": "DELTA",
-      "score": 4,
+      "symbol": "EA",
+      "score": 3,
       "tags": [
-        "Sell-on-Fact"
+        "Turnaround",
+        "M&A/ร่วมทุน"
       ],
-      "headline": "ต่างชาติลุยซื้อผ่าน NVDR สูงสุดในตลาด 1.23 พันล้านบาท หนุนกลุ่มอิเล็กทรอนิกส์",
+      "headline": "ผู้ถือหุ้นไฟเขียวแปลงหนี้ TSB 1.13 หมื่นล้านบาท เป็นหุ้นบุริมสิทธิ 24.92%",
       "catalyst_bullets": [
-        "ต่างชาติซื้อสุทธิผ่าน NVDR สูงสุดอันดับ 1 มูลค่า 1,230 ล้านบาท",
-        "แรงซื้อเด่นในกลุ่มอิเล็กทรอนิกส์สอดรับบรรยากาศตลาดเอเชียและวอลล์สตรีทที่ฟื้นตัว"
+        "ที่ประชุมผู้ถือหุ้นมีมติ 97.97% อนุมัติแปลงหนี้ TSB มูลค่า 11,384 ล้านบาท เป็นหุ้นบุริมสิทธิสัดส่วน 24.92%",
+        "ช่วยลดภาระหนี้และเสริมสภาพคล่องให้ TSB พร้อมเปิดโอกาสรับผลตอบแทนผ่านเงินปันผลในอนาคต"
       ],
       "key_numbers": {
         "revenue_mb": null,
@@ -25,31 +26,205 @@
         "net_profit_mb": null,
         "net_profit_yoy_pct": null,
         "net_profit_qoq_pct": null,
-        "deal_value_mb": 1230.0
+        "deal_value_mb": 11384.0
+      },
+      "market_snapshot": {
+        "close_price": 2.48,
+        "pct_change_1d": 1.64,
+        "pct_change_5d": 1.64,
+        "vol_ratio_5d": 0.26
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันปรับขึ้นเพียง 1.64% ยังไม่สะท้อนข่าวดังกล่าวมากนัก",
+      "red_flags": [
+        "แปลงหนี้เป็นทุน"
+      ],
+      "source_url": "https://www.kaohoon.com/news/887287",
+      "pdf_url": null
+    },
+    {
+      "rank": 2,
+      "symbol": "ITD",
+      "score": 3,
+      "tags": [
+        "Turnaround",
+        "M&A/ร่วมทุน"
+      ],
+      "headline": "ผู้ถือหุ้นอนุมัติขายหุ้น ภูมิใจไทยซีเมนต์ ให้ผู้ซื้อรายอื่น เสริมสภาพคล่อง",
+      "catalyst_bullets": [
+        "ที่ประชุมผู้ถือหุ้นมีมติอนุมัติจำหน่ายหุ้นทั้งหมดในภูมิใจไทยซีเมนต์ให้แก่ผู้ซื้อรายอื่น",
+        "ส่งผลให้ดีลเดิมกับกลุ่ม SCC สิ้นสุดลง และ ITD เดินหน้าปรับโครงสร้างทรัพย์สินรับเงินสด"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 0.31,
+        "pct_change_1d": 0.0,
+        "pct_change_5d": 0.0,
+        "vol_ratio_5d": 2.05
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคาหุ้นช่วง 5 วันไม่มีการเปลี่ยนแปลง (0.00%)",
+      "red_flags": [
+        "ขายสินทรัพย์"
+      ],
+      "source_url": "https://www.kaohoon.com/news/887293",
+      "pdf_url": null
+    },
+    {
+      "rank": 3,
+      "symbol": "TRUE",
+      "score": 3,
+      "tags": [
+        "Turnaround"
+      ],
+      "headline": "ขายหุ้น ซีควัน 75.21% พร้อมโอนหนี้ 25 ล้านบาท ถอนตัวธุรกิจโฮมเซอร์วิสคุมผลขาดทุน",
+      "catalyst_bullets": [
+        "บ.ย่อย ทรู อินคิวบ์ ขายหุ้น Seekone 75.21% และโอนสิทธิหนี้เกือบ 25 ล้านบาท หลังขาดทุนต่อเนื่อง",
+        "ตัดธุรกิจที่ไม่ทำกำไรออกจากกลุ่ม ไม่กระทบงบการเงินอย่างมีนัยสำคัญ"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": 25.0
+      },
+      "market_snapshot": {
+        "close_price": 12.6,
+        "pct_change_1d": -0.79,
+        "pct_change_5d": 3.7,
+        "vol_ratio_5d": 0.64
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคาหุ้น 5 วันบวกขึ้น 3.70% ยังอยู่ในระดับปกติ",
+      "red_flags": [
+        "ขายสินทรัพย์"
+      ],
+      "source_url": "https://www.kaohoon.com/news/887280",
+      "pdf_url": null
+    },
+    {
+      "rank": 4,
+      "symbol": "KGEN",
+      "score": 3,
+      "tags": [
+        "Turnaround"
+      ],
+      "headline": "ผนึก Chery โชว์รถงาน Motor Expo ดันเป้ายอดจอง 2.5 หมื่นคัน",
+      "catalyst_bullets": [
+        "รัฐบาลสนับสนุนโครงการเปลี่ยนผ่านพลังงาน เข้าเยี่ยมชมบูธความร่วมมือ KGEN และ Chery",
+        "ตั้งเป้ายอดจองในงาน 25,000 คัน เพื่อผลักดันเป้ายอดขายปี 2570 แตะ 100,000 คัน"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 2.18,
+        "pct_change_1d": 1.87,
+        "pct_change_5d": 0.0,
+        "vol_ratio_5d": 2.05
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันทรงตัวที่ 0.00%",
+      "red_flags": [
+        "ข่าวลือไม่มีตัวเลขยืนยัน"
+      ],
+      "source_url": "https://www.kaohoon.com/news/887288",
+      "pdf_url": null
+    },
+    {
+      "rank": 5,
+      "symbol": "SCC",
+      "score": 2,
+      "tags": [
+        "M&A/ร่วมทุน"
+      ],
+      "headline": "พับแผนเข้าซื้อ ภูมิใจไทยซีเมนต์ หลังผู้ถือหุ้น ITD เทใจขายให้รายอื่น",
+      "catalyst_bullets": [
+        "ข้อเสนอซื้อหุ้นสิ้นผลบังคับ หลัง ITD มีมติขายหุ้นภูมิใจไทยซีเมนต์ให้แก่บุคคลอื่น",
+        "พลาดโอกาสขยายกำลังการผลิตผ่านการซื้อกิจการในครั้งนี้"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 237.0,
+        "pct_change_1d": 0.0,
+        "pct_change_5d": 6.76,
+        "vol_ratio_5d": 0.52
+      },
+      "sell_on_fact_risk": "MEDIUM",
+      "sell_on_fact_reason": "ราคา 5 วันขยับขึ้น 6.76% และมีข่าวยกเลิกการเข้าซื้อสินทรัพย์",
+      "red_flags": [],
+      "source_url": "https://www.kaohoon.com/news/887293",
+      "pdf_url": null
+    },
+    {
+      "rank": 6,
+      "symbol": "DELTA",
+      "score": 2,
+      "tags": [
+        "Sell-on-Fact"
+      ],
+      "headline": "เผชิญแรงเทขายกดดันดัชนี หลังราคา 5 วันพุ่งแรงกว่า 13%",
+      "catalyst_bullets": [
+        "ถูกแรงขายทำกำไรตามทิศทางหุ้นเทคโนโลยีในภูมิภาคเอเชียก่อนช่วงวันหยุดยาว",
+        "นักลงทุนต่างชาติเทขายสุทธิกดดันภาพรวมตลาด"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
       },
       "market_snapshot": {
         "close_price": 191.0,
         "pct_change_1d": 9.14,
         "pct_change_5d": 13.02,
-        "vol_ratio_5d": 1.65
+        "vol_ratio_5d": 1.06
       },
       "sell_on_fact_risk": "HIGH",
-      "sell_on_fact_reason": "ราคา 5 วันปรับตัวขึ้นแรงถึง +13.02% มีความเสี่ยง Sell-on-Fact สูงหลังรับรู้เม็ดเงินไหลเข้า",
+      "sell_on_fact_reason": "ราคาหุ้น 5 วันบวกขึ้นมาแล้วถึง 13.02% ทำให้มีความเสี่ยง Sell-on-Fact สูงมาก",
       "red_flags": [],
-      "source_url": "https://www.kaohoon.com/news/886993",
+      "source_url": "https://hoonsmart.com/archives/452247",
       "pdf_url": null
     },
     {
-      "rank": 2,
-      "symbol": "TU",
-      "score": 3,
+      "rank": 7,
+      "symbol": "CHO",
+      "score": 1,
       "tags": [
-        "Sell-on-Fact"
+        "งบต่ำคาด/ขาดทุน"
       ],
-      "headline": "โบรกฯ ชูเป็นหุ้นเด่น รับผลบวกหุ้นปันผลและตลาด Sideway Up",
+      "headline": "เตือนภัยถูกฟ้องล้มละลาย มูลหนี้ 26.79 ล้านบาท ศาลนัดพิจารณา 8 ธ.ค. 69",
       "catalyst_bullets": [
-        "บล.ดาโอ และ บล.เอเซีย พลัส เลือกเป็นหุ้นเด่นในกลุ่มปันผลและกลยุทธ์รับมือตลาดผันผวน",
-        "กลุ่มปันผลเด่นได้รับความสนใจจากปัจจัยหนุนมาตรการ TISA และผลตอบแทนเฉลี่ย 5.5%"
+        "ได้รับหมายเรียกและสำเนาคำฟ้องคดีล้มละลายมูลหนี้ 26.79 ล้านบาท",
+        "บริษัทอยู่ระหว่างหารือที่ปรึกษากฎหมายเพื่อต่อสู้คดี ยังไม่มีคำสั่งพิทักษ์ทรัพย์เด็ดขาด"
       ],
       "key_numbers": {
         "revenue_mb": null,
@@ -58,117 +233,20 @@
         "net_profit_mb": null,
         "net_profit_yoy_pct": null,
         "net_profit_qoq_pct": null,
-        "deal_value_mb": null
+        "deal_value_mb": 26.79
       },
       "market_snapshot": {
-        "close_price": 13.75,
-        "pct_change_1d": 2.61,
-        "pct_change_5d": 7.0,
-        "vol_ratio_5d": 1.81
-      },
-      "sell_on_fact_risk": "MEDIUM",
-      "sell_on_fact_reason": "ราคา 5 วันปรับตัวขึ้น +7.00% ขานรับบทวิเคราะห์ไปบ้างแล้ว",
-      "red_flags": [],
-      "source_url": "https://hoonsmart.com/archives/452141",
-      "pdf_url": null
-    },
-    {
-      "rank": 3,
-      "symbol": "ICHI",
-      "score": 3,
-      "tags": [
-        "Sell-on-Fact"
-      ],
-      "headline": "ติดโผ 1 ใน 12 หุ้นปันผลเด่นรับมือความผันผวนของตลาด",
-      "catalyst_bullets": [
-        "บล.เอเซีย พลัส แนะนำเป็นหุ้นตั้งรับจากชุด 12 หุ้นปันผลพื้นฐานแกร่งยีลด์เฉลี่ย 5.5%",
-        "ได้รับความสนใจท่ามกลางความไม่แน่นอนของตลาดการเงินโลกและเกณฑ์ TISA"
-      ],
-      "key_numbers": {
-        "revenue_mb": null,
-        "revenue_yoy_pct": null,
-        "revenue_qoq_pct": null,
-        "net_profit_mb": null,
-        "net_profit_yoy_pct": null,
-        "net_profit_qoq_pct": null,
-        "deal_value_mb": null
-      },
-      "market_snapshot": {
-        "close_price": 16.35,
-        "pct_change_1d": 5.83,
-        "pct_change_5d": 11.99,
-        "vol_ratio_5d": 3.45
-      },
-      "sell_on_fact_risk": "HIGH",
-      "sell_on_fact_reason": "ราคาปรับขึ้นแรงถึง +11.99% ในรอบ 5 วันก่อนหน้า มีความเสี่ยงปรับฐานระยะสั้น",
-      "red_flags": [],
-      "source_url": "https://www.kaohoon.com/news/886986",
-      "pdf_url": null
-    },
-    {
-      "rank": 4,
-      "symbol": "TISCO",
-      "score": 3,
-      "tags": [
-        "งบโตเซอร์ไพรส์"
-      ],
-      "headline": "บล.ดาโอ แนะนำเป็นหุ้นเด่นรับแนวโน้มตลาด Sideway Up",
-      "catalyst_bullets": [
-        "ติดโผหุ้นแนะนำของ บล.ดาโอ รับโมเมนตัมตลาดภาพรวมที่คาดว่าจะเคลื่อนไหวแบบ Sideway up",
-        "ราคาเคลื่อนไหวทรงตัว ไม่มีความร้อนแรงเกินไป"
-      ],
-      "key_numbers": {
-        "revenue_mb": null,
-        "revenue_yoy_pct": null,
-        "revenue_qoq_pct": null,
-        "net_profit_mb": null,
-        "net_profit_yoy_pct": null,
-        "net_profit_qoq_pct": null,
-        "deal_value_mb": null
-      },
-      "market_snapshot": {
-        "close_price": 126.0,
-        "pct_change_1d": 0.4,
-        "pct_change_5d": 1.61,
-        "vol_ratio_5d": 0.59
+        "close_price": 0.02,
+        "pct_change_1d": 0.0,
+        "pct_change_5d": 0.0,
+        "vol_ratio_5d": null
       },
       "sell_on_fact_risk": "LOW",
-      "sell_on_fact_reason": "ราคา 5 วันปรับขึ้นเพียง +1.61% ความเสี่ยง Sell-on-Fact อยู่ในระดับต่ำ",
-      "red_flags": [],
-      "source_url": "https://hoonsmart.com/archives/452141",
-      "pdf_url": null
-    },
-    {
-      "rank": 5,
-      "symbol": "SMD100",
-      "score": 3,
-      "tags": [
-        "ได้งานใหญ่"
+      "sell_on_fact_reason": "ราคาหุ้น 5 วันไม่เปลี่ยนแปลง (0.00%) อยู่ที่ 0.02 บาท",
+      "red_flags": [
+        "ถูกฟ้องล้มละลาย"
       ],
-      "headline": "เผยความสำเร็จ SleepVerse@TropMed สัญญามาตรฐาน 12 เตียง 5 ปี",
-      "catalyst_bullets": [
-        "เดินหน้าขยายธุรกิจ Sleep Center ผ่านโครงการความร่วมมือ SleepVerse@TropMed",
-        "โครงการมีขนาด 12 เตียง ระยะเวลาตามสัญญา 5 ปี หนุนการเติบโตของธุรกิจบริการ"
-      ],
-      "key_numbers": {
-        "revenue_mb": null,
-        "revenue_yoy_pct": null,
-        "revenue_qoq_pct": null,
-        "net_profit_mb": null,
-        "net_profit_yoy_pct": null,
-        "net_profit_qoq_pct": null,
-        "deal_value_mb": null
-      },
-      "market_snapshot": {
-        "close_price": 1.55,
-        "pct_change_1d": 0.65,
-        "pct_change_5d": 4.03,
-        "vol_ratio_5d": 2.11
-      },
-      "sell_on_fact_risk": "LOW",
-      "sell_on_fact_reason": "ราคา 5 วันปรับขึ้นเพียง +4.03% ยังไม่ตอบสนองข่าวอย่างมีนัยสำคัญ",
-      "red_flags": [],
-      "source_url": "https://hoonsmart.com/archives/452104",
+      "source_url": "https://www.kaohoon.com/news/887279",
       "pdf_url": null
     }
   ]

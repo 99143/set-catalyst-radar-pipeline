@@ -1,0 +1,253 @@
+{
+  "brief_id": "2026-12-05_PM",
+  "brief_date": "2026-12-05",
+  "session": "PM",
+  "generated_at": "2026-12-05T02:23:53+07:00",
+  "model_used": "gemini-3.8-flash",
+  "market_note": "ภาพรวมตลาดมีประเด็นข่าวเฉพาะตัวเด่นในกลุ่มฟื้นฟูโครงสร้างธุรกิจและการปรับพอร์ต โดย EA ผ่านมติแปลงหนี้ TSB เป็นหุ้นบุริมสิทธิ ขณะที่ ITD และ TRUE เคลื่อนไหวขายสินทรัพย์เพื่อตัดขาดทุนและเพิ่มสภาพคล่อง ด้าน DELTA มีความเสี่ยง Sell-on-Fact สูงหลังราคาปรับขึ้นแรง ส่วน CHO เผชิญความเสี่ยงทางกฎหมายคดีล้มละลายที่ต้องติดตามใกล้ชิด",
+  "items": [
+    {
+      "rank": 1,
+      "symbol": "EA",
+      "score": 3,
+      "tags": [
+        "Turnaround",
+        "M&A/ร่วมทุน"
+      ],
+      "headline": "ผู้ถือหุ้นไฟเขียวแปลงหนี้ TSB 1.13 หมื่นล้านบาท เป็นหุ้นบุริมสิทธิ 24.92%",
+      "catalyst_bullets": [
+        "ที่ประชุมผู้ถือหุ้นมีมติ 97.97% อนุมัติแปลงหนี้ TSB มูลค่า 11,384 ล้านบาท เป็นหุ้นบุริมสิทธิสัดส่วน 24.92%",
+        "ช่วยลดภาระหนี้และเสริมสภาพคล่องให้ TSB พร้อมเปิดโอกาสรับผลตอบแทนผ่านเงินปันผลในอนาคต"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": 11384.0
+      },
+      "market_snapshot": {
+        "close_price": 2.48,
+        "pct_change_1d": 1.64,
+        "pct_change_5d": 1.64,
+        "vol_ratio_5d": 0.26
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันปรับขึ้นเพียง 1.64% ยังไม่สะท้อนข่าวดังกล่าวมากนัก",
+      "red_flags": [
+        "แปลงหนี้เป็นทุน"
+      ],
+      "source_url": "https://www.kaohoon.com/news/887287",
+      "pdf_url": null
+    },
+    {
+      "rank": 2,
+      "symbol": "ITD",
+      "score": 3,
+      "tags": [
+        "Turnaround",
+        "M&A/ร่วมทุน"
+      ],
+      "headline": "ผู้ถือหุ้นอนุมัติขายหุ้น ภูมิใจไทยซีเมนต์ ให้ผู้ซื้อรายอื่น เสริมสภาพคล่อง",
+      "catalyst_bullets": [
+        "ที่ประชุมผู้ถือหุ้นมีมติอนุมัติจำหน่ายหุ้นทั้งหมดในภูมิใจไทยซีเมนต์ให้แก่ผู้ซื้อรายอื่น",
+        "ส่งผลให้ดีลเดิมกับกลุ่ม SCC สิ้นสุดลง และ ITD เดินหน้าปรับโครงสร้างทรัพย์สินรับเงินสด"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 0.31,
+        "pct_change_1d": 0.0,
+        "pct_change_5d": 0.0,
+        "vol_ratio_5d": 2.05
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคาหุ้นช่วง 5 วันไม่มีการเปลี่ยนแปลง (0.00%)",
+      "red_flags": [
+        "ขายสินทรัพย์"
+      ],
+      "source_url": "https://www.kaohoon.com/news/887293",
+      "pdf_url": null
+    },
+    {
+      "rank": 3,
+      "symbol": "TRUE",
+      "score": 3,
+      "tags": [
+        "Turnaround"
+      ],
+      "headline": "ขายหุ้น ซีควัน 75.21% พร้อมโอนหนี้ 25 ล้านบาท ถอนตัวธุรกิจโฮมเซอร์วิสคุมผลขาดทุน",
+      "catalyst_bullets": [
+        "บ.ย่อย ทรู อินคิวบ์ ขายหุ้น Seekone 75.21% และโอนสิทธิหนี้เกือบ 25 ล้านบาท หลังขาดทุนต่อเนื่อง",
+        "ตัดธุรกิจที่ไม่ทำกำไรออกจากกลุ่ม ไม่กระทบงบการเงินอย่างมีนัยสำคัญ"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": 25.0
+      },
+      "market_snapshot": {
+        "close_price": 12.6,
+        "pct_change_1d": -0.79,
+        "pct_change_5d": 3.7,
+        "vol_ratio_5d": 0.64
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคาหุ้น 5 วันบวกขึ้น 3.70% ยังอยู่ในระดับปกติ",
+      "red_flags": [
+        "ขายสินทรัพย์"
+      ],
+      "source_url": "https://www.kaohoon.com/news/887280",
+      "pdf_url": null
+    },
+    {
+      "rank": 4,
+      "symbol": "KGEN",
+      "score": 3,
+      "tags": [
+        "Turnaround"
+      ],
+      "headline": "ผนึก Chery โชว์รถงาน Motor Expo ดันเป้ายอดจอง 2.5 หมื่นคัน",
+      "catalyst_bullets": [
+        "รัฐบาลสนับสนุนโครงการเปลี่ยนผ่านพลังงาน เข้าเยี่ยมชมบูธความร่วมมือ KGEN และ Chery",
+        "ตั้งเป้ายอดจองในงาน 25,000 คัน เพื่อผลักดันเป้ายอดขายปี 2570 แตะ 100,000 คัน"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 2.18,
+        "pct_change_1d": 1.87,
+        "pct_change_5d": 0.0,
+        "vol_ratio_5d": 2.05
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันทรงตัวที่ 0.00%",
+      "red_flags": [
+        "ข่าวลือไม่มีตัวเลขยืนยัน"
+      ],
+      "source_url": "https://www.kaohoon.com/news/887288",
+      "pdf_url": null
+    },
+    {
+      "rank": 5,
+      "symbol": "SCC",
+      "score": 2,
+      "tags": [
+        "M&A/ร่วมทุน"
+      ],
+      "headline": "พับแผนเข้าซื้อ ภูมิใจไทยซีเมนต์ หลังผู้ถือหุ้น ITD เทใจขายให้รายอื่น",
+      "catalyst_bullets": [
+        "ข้อเสนอซื้อหุ้นสิ้นผลบังคับ หลัง ITD มีมติขายหุ้นภูมิใจไทยซีเมนต์ให้แก่บุคคลอื่น",
+        "พลาดโอกาสขยายกำลังการผลิตผ่านการซื้อกิจการในครั้งนี้"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 237.0,
+        "pct_change_1d": 0.0,
+        "pct_change_5d": 6.76,
+        "vol_ratio_5d": 0.52
+      },
+      "sell_on_fact_risk": "MEDIUM",
+      "sell_on_fact_reason": "ราคา 5 วันขยับขึ้น 6.76% และมีข่าวยกเลิกการเข้าซื้อสินทรัพย์",
+      "red_flags": [],
+      "source_url": "https://www.kaohoon.com/news/887293",
+      "pdf_url": null
+    },
+    {
+      "rank": 6,
+      "symbol": "DELTA",
+      "score": 2,
+      "tags": [
+        "Sell-on-Fact"
+      ],
+      "headline": "เผชิญแรงเทขายกดดันดัชนี หลังราคา 5 วันพุ่งแรงกว่า 13%",
+      "catalyst_bullets": [
+        "ถูกแรงขายทำกำไรตามทิศทางหุ้นเทคโนโลยีในภูมิภาคเอเชียก่อนช่วงวันหยุดยาว",
+        "นักลงทุนต่างชาติเทขายสุทธิกดดันภาพรวมตลาด"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 191.0,
+        "pct_change_1d": 9.14,
+        "pct_change_5d": 13.02,
+        "vol_ratio_5d": 1.06
+      },
+      "sell_on_fact_risk": "HIGH",
+      "sell_on_fact_reason": "ราคาหุ้น 5 วันบวกขึ้นมาแล้วถึง 13.02% ทำให้มีความเสี่ยง Sell-on-Fact สูงมาก",
+      "red_flags": [],
+      "source_url": "https://hoonsmart.com/archives/452247",
+      "pdf_url": null
+    },
+    {
+      "rank": 7,
+      "symbol": "CHO",
+      "score": 1,
+      "tags": [
+        "งบต่ำคาด/ขาดทุน"
+      ],
+      "headline": "เตือนภัยถูกฟ้องล้มละลาย มูลหนี้ 26.79 ล้านบาท ศาลนัดพิจารณา 8 ธ.ค. 69",
+      "catalyst_bullets": [
+        "ได้รับหมายเรียกและสำเนาคำฟ้องคดีล้มละลายมูลหนี้ 26.79 ล้านบาท",
+        "บริษัทอยู่ระหว่างหารือที่ปรึกษากฎหมายเพื่อต่อสู้คดี ยังไม่มีคำสั่งพิทักษ์ทรัพย์เด็ดขาด"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": 26.79
+      },
+      "market_snapshot": {
+        "close_price": 0.02,
+        "pct_change_1d": 0.0,
+        "pct_change_5d": 0.0,
+        "vol_ratio_5d": null
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคาหุ้น 5 วันไม่เปลี่ยนแปลง (0.00%) อยู่ที่ 0.02 บาท",
+      "red_flags": [
+        "ถูกฟ้องล้มละลาย"
+      ],
+      "source_url": "https://www.kaohoon.com/news/887279",
+      "pdf_url": null
+    }
+  ]
+}
