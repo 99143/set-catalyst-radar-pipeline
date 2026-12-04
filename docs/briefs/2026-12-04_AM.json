@@ -1,0 +1,175 @@
+{
+  "brief_id": "2026-12-04_AM",
+  "brief_date": "2026-12-04",
+  "session": "AM",
+  "generated_at": "2026-12-04T09:42:52+07:00",
+  "model_used": "gemini-3.8-flash",
+  "market_note": "ตลาดเช้านี้ได้รับ Sentiment บวกจากหุ้นกลุ่มชิปและอิเล็กทรอนิกส์ตามตลาดภูมิภาค โดยมีประเด็นมาตรการ TISA และฟันด์โฟลว์ต่างชาติผ่าน NVDR เป็นตัวขับเคลื่อนหลัก หุ้นหลายตัวเริ่มปรับตัวขึ้นมาระดับหนึ่งจึงต้องระวังความเสี่ยงขายทำกำไร",
+  "items": [
+    {
+      "rank": 1,
+      "symbol": "DELTA",
+      "score": 4,
+      "tags": [
+        "Sell-on-Fact"
+      ],
+      "headline": "ต่างชาติลุยซื้อผ่าน NVDR สูงสุดในตลาด 1.23 พันล้านบาท หนุนกลุ่มอิเล็กทรอนิกส์",
+      "catalyst_bullets": [
+        "ต่างชาติซื้อสุทธิผ่าน NVDR สูงสุดอันดับ 1 มูลค่า 1,230 ล้านบาท",
+        "แรงซื้อเด่นในกลุ่มอิเล็กทรอนิกส์สอดรับบรรยากาศตลาดเอเชียและวอลล์สตรีทที่ฟื้นตัว"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": 1230.0
+      },
+      "market_snapshot": {
+        "close_price": 191.0,
+        "pct_change_1d": 9.14,
+        "pct_change_5d": 13.02,
+        "vol_ratio_5d": 1.65
+      },
+      "sell_on_fact_risk": "HIGH",
+      "sell_on_fact_reason": "ราคา 5 วันปรับตัวขึ้นแรงถึง +13.02% มีความเสี่ยง Sell-on-Fact สูงหลังรับรู้เม็ดเงินไหลเข้า",
+      "red_flags": [],
+      "source_url": "https://www.kaohoon.com/news/886993",
+      "pdf_url": null
+    },
+    {
+      "rank": 2,
+      "symbol": "TU",
+      "score": 3,
+      "tags": [
+        "Sell-on-Fact"
+      ],
+      "headline": "โบรกฯ ชูเป็นหุ้นเด่น รับผลบวกหุ้นปันผลและตลาด Sideway Up",
+      "catalyst_bullets": [
+        "บล.ดาโอ และ บล.เอเซีย พลัส เลือกเป็นหุ้นเด่นในกลุ่มปันผลและกลยุทธ์รับมือตลาดผันผวน",
+        "กลุ่มปันผลเด่นได้รับความสนใจจากปัจจัยหนุนมาตรการ TISA และผลตอบแทนเฉลี่ย 5.5%"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 13.75,
+        "pct_change_1d": 2.61,
+        "pct_change_5d": 7.0,
+        "vol_ratio_5d": 1.81
+      },
+      "sell_on_fact_risk": "MEDIUM",
+      "sell_on_fact_reason": "ราคา 5 วันปรับตัวขึ้น +7.00% ขานรับบทวิเคราะห์ไปบ้างแล้ว",
+      "red_flags": [],
+      "source_url": "https://hoonsmart.com/archives/452141",
+      "pdf_url": null
+    },
+    {
+      "rank": 3,
+      "symbol": "ICHI",
+      "score": 3,
+      "tags": [
+        "Sell-on-Fact"
+      ],
+      "headline": "ติดโผ 1 ใน 12 หุ้นปันผลเด่นรับมือความผันผวนของตลาด",
+      "catalyst_bullets": [
+        "บล.เอเซีย พลัส แนะนำเป็นหุ้นตั้งรับจากชุด 12 หุ้นปันผลพื้นฐานแกร่งยีลด์เฉลี่ย 5.5%",
+        "ได้รับความสนใจท่ามกลางความไม่แน่นอนของตลาดการเงินโลกและเกณฑ์ TISA"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 16.35,
+        "pct_change_1d": 5.83,
+        "pct_change_5d": 11.99,
+        "vol_ratio_5d": 3.45
+      },
+      "sell_on_fact_risk": "HIGH",
+      "sell_on_fact_reason": "ราคาปรับขึ้นแรงถึง +11.99% ในรอบ 5 วันก่อนหน้า มีความเสี่ยงปรับฐานระยะสั้น",
+      "red_flags": [],
+      "source_url": "https://www.kaohoon.com/news/886986",
+      "pdf_url": null
+    },
+    {
+      "rank": 4,
+      "symbol": "TISCO",
+      "score": 3,
+      "tags": [
+        "งบโตเซอร์ไพรส์"
+      ],
+      "headline": "บล.ดาโอ แนะนำเป็นหุ้นเด่นรับแนวโน้มตลาด Sideway Up",
+      "catalyst_bullets": [
+        "ติดโผหุ้นแนะนำของ บล.ดาโอ รับโมเมนตัมตลาดภาพรวมที่คาดว่าจะเคลื่อนไหวแบบ Sideway up",
+        "ราคาเคลื่อนไหวทรงตัว ไม่มีความร้อนแรงเกินไป"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 126.0,
+        "pct_change_1d": 0.4,
+        "pct_change_5d": 1.61,
+        "vol_ratio_5d": 0.59
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันปรับขึ้นเพียง +1.61% ความเสี่ยง Sell-on-Fact อยู่ในระดับต่ำ",
+      "red_flags": [],
+      "source_url": "https://hoonsmart.com/archives/452141",
+      "pdf_url": null
+    },
+    {
+      "rank": 5,
+      "symbol": "SMD100",
+      "score": 3,
+      "tags": [
+        "ได้งานใหญ่"
+      ],
+      "headline": "เผยความสำเร็จ SleepVerse@TropMed สัญญามาตรฐาน 12 เตียง 5 ปี",
+      "catalyst_bullets": [
+        "เดินหน้าขยายธุรกิจ Sleep Center ผ่านโครงการความร่วมมือ SleepVerse@TropMed",
+        "โครงการมีขนาด 12 เตียง ระยะเวลาตามสัญญา 5 ปี หนุนการเติบโตของธุรกิจบริการ"
+      ],
+      "key_numbers": {
+        "revenue_mb": null,
+        "revenue_yoy_pct": null,
+        "revenue_qoq_pct": null,
+        "net_profit_mb": null,
+        "net_profit_yoy_pct": null,
+        "net_profit_qoq_pct": null,
+        "deal_value_mb": null
+      },
+      "market_snapshot": {
+        "close_price": 1.55,
+        "pct_change_1d": 0.65,
+        "pct_change_5d": 4.03,
+        "vol_ratio_5d": 2.11
+      },
+      "sell_on_fact_risk": "LOW",
+      "sell_on_fact_reason": "ราคา 5 วันปรับขึ้นเพียง +4.03% ยังไม่ตอบสนองข่าวอย่างมีนัยสำคัญ",
+      "red_flags": [],
+      "source_url": "https://hoonsmart.com/archives/452104",
+      "pdf_url": null
+    }
+  ]
+}
